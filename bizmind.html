@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIZMIND Case Study | Ivan Lee Dorillo</title>
+    <meta name="description"
+        content="Evidence-based case study of BIZMIND — an open-source, AI-assisted business analytics and decision-support web application built by Ivan Lee Dorillo.">
+    <link rel="canonical" href="https://ivanleedorillo-ops.github.io/Dorillo-Portfolio/bizmind.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://ivanleedorillo-ops.github.io/Dorillo-Portfolio/bizmind.html">
+    <meta property="og:title" content="BIZMIND Case Study — From Sales Records to Smarter Business Decisions">
+    <meta property="og:description"
+        content="Explore the business problems, deterministic financial engine, 5-agent Pixel Office workflow, verified tests, and honest limitations of BIZMIND.">
+    <meta property="og:image"
+        content="https://ivanleedorillo-ops.github.io/Dorillo-Portfolio/assets/images/bizmind/office-preview.webp">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta name="theme-color" content="#F5F1E8">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/pixel-office.css">
+
+    <script>
+        (function () {
+            try {
+                const saved = localStorage.getItem('theme');
+                const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                const theme = (saved === 'dark' || saved === 'light') ? saved : (prefersDark ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand-link" aria-label="Return to Ivan Lee Dorillo Digital Office">
+                <img src="favicon.svg" alt="" class="brand-mark" width="34" height="34">
+                <span class="brand-text">
+                    <span class="brand-name">Ivan Lee Dorillo</span>
+                    <span class="brand-sub">DIGITAL OFFICE</span>
+                </span>
+            </a>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links" id="primary-navigation">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="bizmind.html" aria-current="page">BIZMIND</a></li>
+                    <li><a href="index.html#projects">Projects</a></li>
+                    <li><a href="index.html#process">How I Work</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch office lighting mode"
+                    aria-pressed="false">
+                    <span class="icon-day" aria-hidden="true">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" />
+                        </svg>
+                    </span>
+                    <span class="icon-night" aria-hidden="true">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </span>
+                    <span class="theme-label-light">Night Office</span>
+                    <span class="theme-label-dark">Day Office</span>
+                </button>
+
+                <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Open navigation menu"
+                    aria-controls="primary-navigation" aria-expanded="false">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                        stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- CASE STUDY HERO -->
+        <section class="case-hero">
+            <div class="container">
+                <a href="index.html#bizmind" class="breadcrumb">&larr; Back to Digital Office</a>
+
+                <div class="bizmind-brand-row">
+                    <img src="assets/images/bizmind/bizmind-mark.svg" alt="BIZMIND logo mark" width="46" height="46">
+                    <div>
+                        <span class="pixel-label pixel-label--sage" style="margin-bottom: 0.25rem;">FLAGSHIP CASE STUDY</span>
+                        <div class="mono-tag">Apache-2.0 Open Source &middot; Published V1.6.2 &middot; Locally Verified V1.6.4</div>
+                    </div>
+                </div>
+
+                <h1 style="max-width: 22ch; margin-bottom: 1rem;">From Sales Records to Smarter Business Decisions.</h1>
+                <p class="section-lead" style="max-width: 68ch; margin-bottom: 1.65rem;">
+                    BIZMIND is an independent, self-hosted business intelligence and decision-support application
+                    designed to turn everyday sales CSV exports into verified financial summaries, rolling-origin
+                    forecasts, and evidence-linked strategic reports—visualized inside a cozy pixel-art AI Headquarters.
+                </p>
+
+                <div class="btn-group">
+                    <a href="https://github.com/ivanleedorillo-ops/BIZMIND" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-primary">Explore GitHub Repository</a>
+                    <a href="https://ivanleedorillo-ops.github.io/BIZMIND/" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-secondary">View Public Project Showcase &nearr;</a>
+                    <a href="#interactive-demo" class="btn btn-ghost">Try Illustrative Sample</a>
+                </div>
+
+                <nav class="case-nav-pills" aria-label="Case study sections">
+                    <a href="#challenge">01 Challenge</a>
+                    <a href="#approach">02 Approach &amp; Workflow</a>
+                    <a href="#features">03 Business Features</a>
+                    <a href="#solution">04 Screenshots</a>
+                    <a href="#interactive-demo">05 Sample Explorer</a>
+                    <a href="#validation">06 Verified Evidence</a>
+                    <a href="#limitations">07 Limitations</a>
+                    <a href="#learnings">08 Learnings &amp; Stack</a>
+                </nav>
+            </div>
+        </section>
+
+        <!-- 01 THE CHALLENGE -->
+        <section id="challenge" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="pixel-label">01 &middot; THE CHALLENGE</span>
+                    <h2>Why Sales Spreadsheets Rarely Answer the Real Questions</h2>
+                    <p class="section-lead">
+                        Small and mid-sized businesses routinely export POS receipts, accounting ledgers, or online
+                        store sheets—only to run into practical hurdles whenever they try to understand what is
+                        actually happening.
+                    </p>
+                </div>
+
+                <div class="problem-grid">
+                    <div class="problem-item">
+                        <span class="problem-num">01 &middot; VOLUME</span>
+                        <h4>Messy, inconsistent exports</h4>
+                        <p>Files arrive with different delimiters, currency marks, encodings, Filipino or English column headers, duplicate rows, or summary footers.</p>
+                    </div>
+                    <div class="problem-item">
+                        <span class="problem-num">02 &middot; MANUAL EFFORT</span>
+                        <h4>Hours checking spreadsheets</h4>
+                        <p>Reconciling gross sales, discounts, credit notes, shipping, and missing cost columns manually is slow and error-prone.</p>
+                    </div>
+                    <div class="problem-item">
+                        <span class="problem-num">03 &middot; BLIND SPOTS</span>
+                        <h4>Hidden drivers of change</h4>
+                        <p>Company-wide totals can hide a single declining wholesale account, a channel losing money on discounts, or creeping product unit costs.</p>
+                    </div>
+                    <div class="problem-item">
+                        <span class="problem-num">04 &middot; TRUST GAP</span>
+                        <h4>Unverified AI summaries</h4>
+                        <p>Pasting raw numbers into a generic chat box risks hallucinated math, exposed customer identities, and confident advice unsupported by data.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 THE APPROACH & 4-STAGE WORKFLOW -->
+        <section id="approach" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="pixel-label pixel-label--blue">02 &middot; THE APPROACH</span>
+                    <h2>Deterministic Math First. Evidence-Constrained AI Second.</h2>
+                    <p class="section-lead">
+                        BIZMIND was engineered around a strict boundary: server-side code computes every financial
+                        number with exact decimal precision (<code>brick/math</code>) and checks data coverage before
+                        any AI agent writes a single sentence.
+                    </p>
+                </div>
+
+                <div class="pipeline-wrap">
+                    <div class="pipeline-grid" role="group" aria-label="BIZMIND four-stage workflow">
+                        <button type="button" class="pipeline-stage" data-pipeline-stage="1" aria-pressed="true">
+                            <canvas class="pipeline-pixel-canvas" data-bizmind-stage-canvas="1" width="42" height="27"
+                                aria-hidden="true"></canvas>
+                            <span class="pipeline-step-tag">STAGE 01</span>
+                            <h4>Upload</h4>
+                            <p>Smart Auto Import inspects encoding, delimiters, duplicates, and header semantics.</p>
+                        </button>
+                        <button type="button" class="pipeline-stage" data-pipeline-stage="2" aria-pressed="false">
+                            <canvas class="pipeline-pixel-canvas" data-bizmind-stage-canvas="2" width="42" height="27"
+                                aria-hidden="true"></canvas>
+                            <span class="pipeline-step-tag">STAGE 02</span>
+                            <h4>Analyze</h4>
+                            <p>Exact BigDecimal calculations, coverage validation, and causal rolling-origin forecasts.</p>
+                        </button>
+                        <button type="button" class="pipeline-stage" data-pipeline-stage="3" aria-pressed="false">
+                            <canvas class="pipeline-pixel-canvas" data-bizmind-stage-canvas="3" width="42" height="27"
+                                aria-hidden="true"></canvas>
+                            <span class="pipeline-step-tag">STAGE 03</span>
+                            <h4>Review</h4>
+                            <p>Queued multi-agent workflow interprets verified evidence IDs with up to 2 review rounds.</p>
+                        </button>
+                        <button type="button" class="pipeline-stage" data-pipeline-stage="4" aria-pressed="false">
+                            <canvas class="pipeline-pixel-canvas" data-bizmind-stage-canvas="4" width="42" height="27"
+                                aria-hidden="true"></canvas>
+                            <span class="pipeline-step-tag">STAGE 04</span>
+                            <h4>Understand &amp; Plan</h4>
+                            <p>21 automated consistency checks validate the final Executive, Comprehensive, and Action views.</p>
+                        </button>
+                    </div>
+
+                    <div class="pipeline-detail-bar" aria-live="polite">
+                        <div>
+                            <strong id="pipeline-detail-title">Stage 1 — Upload Sales CSV</strong>
+                            <p id="pipeline-detail-summary" style="margin-top: 0.25rem;"></p>
+                        </div>
+                        <span id="pipeline-detail-actor" class="mono-tag"></span>
+                    </div>
+                </div>
+
+                <!-- 5-Agent Pixel Office Roster -->
+                <div style="margin-top: 2.5rem;">
+                    <h3>Inside BIZMIND's Five-Agent Pixel Office</h3>
+                    <p style="font-size: 0.94rem; max-width: 74ch; margin-bottom: 1rem;">
+                        Each stage is orchestrated via Laravel's database queue (<code>workflows</code>) and visualized
+                        live inside an isometric Pixel Office. Each agent receives only a bounded, typed evidence
+                        contract for its role—never raw CSV rows or unhashed customer identifiers.
+                    </p>
+                    <div class="agents-grid">
+                        <article class="agent-card">
+                            <div class="agent-header">
+                                <canvas class="agent-avatar-canvas" data-agent-avatar="mira" width="22" height="22"
+                                    aria-hidden="true"></canvas>
+                                <div>
+                                    <div class="agent-name">Mira</div>
+                                    <div class="agent-role-code">A01 &middot; BLUE</div>
+                                </div>
+                            </div>
+                            <div class="agent-title">Data Engineer</div>
+                            <p class="agent-desc">Runs deterministic data validation, coverage checks, BigDecimal analytics, and forecast baselines.</p>
+                            <span class="agent-mode-tag">0 AI Provider Calls</span>
+                        </article>
+
+                        <article class="agent-card">
+                            <div class="agent-header">
+                                <canvas class="agent-avatar-canvas" data-agent-avatar="jon" width="22" height="22"
+                                    aria-hidden="true"></canvas>
+                                <div>
+                                    <div class="agent-name">Jon</div>
+                                    <div class="agent-role-code">A02 &middot; GREEN</div>
+                                </div>
+                            </div>
+                            <div class="agent-title">Sales &amp; Financial Analyst</div>
+                            <p class="agent-desc">Explains verified revenue totals, unit-cost pressure, margin leakage, and forecast bounds.</p>
+                            <span class="agent-mode-tag">Parallel Stage 2</span>
+                        </article>
+
+                        <article class="agent-card">
+                            <div class="agent-header">
+                                <canvas class="agent-avatar-canvas" data-agent-avatar="lina" width="22" height="22"
+                                    aria-hidden="true"></canvas>
+                                <div>
+                                    <div class="agent-name">Lina</div>
+                                    <div class="agent-role-code">A03 &middot; PURPLE</div>
+                                </div>
+                            </div>
+                            <div class="agent-title">Marketing &amp; Growth Analyst</div>
+                            <p class="agent-desc">Proposes catalog and channel experiments grounded in aggregate, pseudonymous customer signals.</p>
+                            <span class="agent-mode-tag">Parallel Stage 2</span>
+                        </article>
+
+                        <article class="agent-card">
+                            <div class="agent-header">
+                                <canvas class="agent-avatar-canvas" data-agent-avatar="amara" width="22" height="22"
+                                    aria-hidden="true"></canvas>
+                                <div>
+                                    <div class="agent-name">Amara</div>
+                                    <div class="agent-role-code">A04 &middot; ORANGE</div>
+                                </div>
+                            </div>
+                            <div class="agent-title">Chief Analyst &amp; Reviewer</div>
+                            <p class="agent-desc">Audits both analyst drafts, flags contradictions or unsupported claims, and logs unresolved items.</p>
+                            <span class="agent-mode-tag">Up to 2 Revisions</span>
+                        </article>
+
+                        <article class="agent-card">
+                            <div class="agent-header">
+                                <canvas class="agent-avatar-canvas" data-agent-avatar="dev" width="22" height="22"
+                                    aria-hidden="true"></canvas>
+                                <div>
+                                    <div class="agent-name">Dev</div>
+                                    <div class="agent-role-code">A05 &middot; GOLD</div>
+                                </div>
+                            </div>
+                            <div class="agent-title">Executive Strategist</div>
+                            <p class="agent-desc">Prioritizes approved findings into 30-60-90 roadmaps, KPIs, and explicit decision rules.</p>
+                            <span class="agent-mode-tag">21-Check Validated</span>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 BUSINESS-ORIENTED FEATURES -->
+        <section id="features" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="pixel-label pixel-label--sage">03 &middot; BUSINESS FEATURES</span>
+                    <h2>What Business Owners Actually Get</h2>
+                    <p class="section-lead">
+                        Every capability below has been verified against BIZMIND's actual implemented codebase and
+                        documentation.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+                    <article class="feature-pill-card">
+                        <h4>Sales Performance</h4>
+                        <p>Understand how sales are changing across 7-day, 30-day, 90-day, 6-month, 12-month, YTD, and custom windows.</p>
+                    </article>
+                    <article class="feature-pill-card">
+                        <h4>Revenue Analysis</h4>
+                        <p>Identify important increases and decreases through gross-to-net revenue bridges, discounts, and signed credit notes.</p>
+                    </article>
+                    <article class="feature-pill-card">
+                        <h4>Customer Insights</h4>
+                        <p>Discover which pseudonymous accounts drive concentration, repeat orders, or sudden declines without exposing raw IDs to AI.</p>
+                    </article>
+                    <article class="feature-pill-card">
+                        <h4>Profitability</h4>
+                        <p>Review gross margin and after-shipping profitability when valid cost records exist—and mark margins unavailable when costs are missing.</p>
+                    </article>
+                    <article class="feature-pill-card">
+                        <h4>Forecasting</h4>
+                        <p>Explore possible short-term outcomes using strictly causal rolling-origin statistical models with visible MAE/WAPE error ranges.</p>
+                    </article>
+                    <article class="feature-pill-card">
+                        <h4>Strategic Reports</h4>
+                        <p>Turn analysis into Executive Overviews, 20-section reports, Action Plans, CSV/JSON exports, and A4 print-ready PDFs.</p>
+                    </article>
+                    <article class="feature-pill-card">
+                        <h4>Data Quality &amp; Coverage</h4>
+                        <p>Understand missing days, incomplete open periods, and confirmed zero-sales closures before making comparisons.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 THE SOLUTION — ACTUAL SCREENSHOTS -->
+        <section id="solution" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="pixel-label">04 &middot; THE SOLUTION IN ACTION</span>
+                    <h2>Actual Application Captures (Synthetic Demo Data)</h2>
+                    <p class="section-lead">
+                        All six screenshots below were captured directly from BIZMIND running on synthetic demonstration
+                        data (<code>HarvestMart Demo</code>). Click any screen to inspect it at full size.
+                    </p>
+                </div>
+
+                <div class="screenshot-gallery">
+                    <article class="office-card gallery-card">
+                        <button type="button" data-preview-src="assets/images/bizmind/hq-workspace-light.webp"
+                            data-preview-title="AI Headquarters — Daytime Office"
+                            data-preview-alt="BIZMIND AI Headquarters in light mode showing the isometric pixel office and task inspector."
+                            data-preview-caption="Full-viewport isometric Pixel Office synchronized with backend Laravel queue workflow events.">
+                            <img src="assets/images/bizmind/hq-workspace-light.webp"
+                                alt="BIZMIND AI Headquarters in daytime light theme" width="1440" height="864"
+                                loading="lazy" decoding="async">
+                        </button>
+                        <div class="gallery-card-meta">
+                            <h4>AI Headquarters (Daytime Mode)</h4>
+                            <p>Isometric Pixel Office visualizing workflow stages alongside the live agent inspector.</p>
+                        </div>
+                    </article>
+
+                    <article class="office-card gallery-card">
+                        <button type="button" data-preview-src="assets/images/bizmind/hq-workspace-dark.webp"
+                            data-preview-title="AI Headquarters — Nighttime Office"
+                            data-preview-alt="BIZMIND AI Headquarters in dark mode showing warm lit workspaces."
+                            data-preview-caption="Nighttime office lighting mode synchronized across UI controls and the Pixel Office.">
+                            <img src="assets/images/bizmind/hq-workspace-dark.webp"
+                                alt="BIZMIND AI Headquarters in dark nighttime theme" width="1440" height="864"
+                                loading="lazy" decoding="async">
+                        </button>
+                        <div class="gallery-card-meta">
+                            <h4>AI Headquarters (Nighttime Mode)</h4>
+                            <p>Dark workspace view with live workflow completion status and replayable office activity.</p>
+                        </div>
+                    </article>
+
+                    <article class="office-card gallery-card">
+                        <button type="button" data-preview-src="assets/images/bizmind/ui-analytics.webp"
+                            data-preview-title="Sales Overview & Coverage Intelligence"
+                            data-preview-alt="BIZMIND Sales Analytics page showing confirmed 365-day coverage, net revenue, and gross profit."
+                            data-preview-caption="Deterministic sales metrics with explicit recorded-vs-confirmed coverage indicators and comparability guards.">
+                            <img src="assets/images/bizmind/ui-analytics.webp"
+                                alt="BIZMIND Sales Analytics screen with coverage indicator and KPI cards" width="1440"
+                                height="864" loading="lazy" decoding="async">
+                        </button>
+                        <div class="gallery-card-meta">
+                            <h4>Sales Analytics &amp; Coverage</h4>
+                            <p>Verified net revenue, receipts, gross margin, and explicit missing-period withholding.</p>
+                        </div>
+                    </article>
+
+                    <article class="office-card gallery-card">
+                        <button type="button" data-preview-src="assets/images/bizmind/ui-forecast.webp"
+                            data-preview-title="Deterministic Rolling-Origin Forecast"
+                            data-preview-alt="BIZMIND Revenue Forecast chart showing historical weeks and a four-week projection band."
+                            data-preview-caption="Rolling-origin statistical forecasting displaying winning model, holdout MAE, freshness, and projection bounds.">
+                            <img src="assets/images/bizmind/ui-forecast.webp"
+                                alt="BIZMIND Revenue Forecast view showing four-week projection" width="1440"
+                                height="864" loading="lazy" decoding="async">
+                        </button>
+                        <div class="gallery-card-meta">
+                            <h4>Rolling-Origin Revenue Forecast</h4>
+                            <p>Causal holdout model evaluation showing freshness dates, MAE error, and historical bands.</p>
+                        </div>
+                    </article>
+
+                    <article class="office-card gallery-card">
+                        <button type="button" data-preview-src="assets/images/bizmind/ui-report-cover.webp"
+                            data-preview-title="20-Section Strategic Consultancy Report"
+                            data-preview-alt="BIZMIND Strategic Report showing Executive Overview, 20-Section Comprehensive Report, and Action Plan tabs."
+                            data-preview-caption="Revision-pinned strategic report with evidence references, JSON export, and paginated A4 PDF print mode.">
+                            <img src="assets/images/bizmind/ui-report-cover.webp"
+                                alt="BIZMIND Strategic Business Report interface" width="1440" height="864"
+                                loading="lazy" decoding="async">
+                        </button>
+                        <div class="gallery-card-meta">
+                            <h4>Validated Strategic Report</h4>
+                            <p>Three report modes (Executive, 20-Section Comprehensive, Action Plan) with A4 PDF printing.</p>
+                        </div>
+                    </article>
+
+                    <article class="office-card gallery-card">
+                        <button type="button" data-preview-src="assets/images/bizmind/ui-import.webp"
+                            data-preview-title="Smart CSV Import & Validation Preview"
+                            data-preview-alt="BIZMIND CSV sales import interface showing mapping and coverage controls."
+                            data-preview-caption="Smart Auto Import validates encoding, column mapping, duplicates, and source date coverage before commit.">
+                            <img src="assets/images/bizmind/ui-import.webp"
+                                alt="BIZMIND Smart CSV Import and preview workflow" width="1440" height="864"
+                                loading="lazy" decoding="async">
+                        </button>
+                        <div class="gallery-card-meta">
+                            <h4>Smart CSV Auto Import</h4>
+                            <p>Detects encodings, headers, duplicates, and coverage gaps before committing rows to the ledger.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05 INTERACTIVE ILLUSTRATIVE DEMO -->
+        <section id="interactive-demo" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="pixel-label pixel-label--amber">05 &middot; INTERACTIVE ILLUSTRATIVE SAMPLE</span>
+                    <h2>Explore Precomputed Synthetic Scenarios</h2>
+                    <p class="section-lead">
+                        This static portfolio never connects to private APIs or exposes credentials. Select a
+                        precomputed synthetic validation scenario below to inspect how BIZMIND structures findings.
+                    </p>
+                </div>
+
+                <div class="demo-box">
+                    <div class="demo-header">
+                        <div class="demo-tabs" role="tablist" aria-label="Synthetic business sample datasets">
+                            <button type="button" class="demo-tab" role="tab" aria-selected="true"
+                                data-demo-dataset="harvestmart">HarvestMart Retail</button>
+                            <button type="button" class="demo-tab" role="tab" aria-selected="false"
+                                data-demo-dataset="copperline">Copperline Coffee (5-Yr)</button>
+                            <button type="button" class="demo-tab" role="tab" aria-selected="false"
+                                data-demo-dataset="clifton">Clifton Wholesale (5-Yr)</button>
+                        </div>
+                        <span id="demo-dataset-badge" class="demo-disclaimer">Illustrative Precomputed Sample</span>
+                    </div>
+
+                    <div id="demo-kpis" class="demo-kpi-grid" aria-live="polite"></div>
+
+                    <div class="demo-body-grid">
+                        <div class="demo-chart-panel">
+                            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.4rem;">
+                                <strong style="font-size:0.9rem;">Revenue Trend Preview</strong>
+                                <span style="font-size:0.75rem; color:var(--text-muted);">*Striped bar = projection / partial period</span>
+                            </div>
+                            <div id="demo-bars" class="demo-bars"></div>
+                            <div id="demo-bar-labels" class="demo-bar-labels"></div>
+                        </div>
+
+                        <div class="demo-insights-panel" aria-live="polite">
+                            <div class="demo-insight-block">
+                                <div class="demo-insight-title">EXAMPLE BUSINESS INSIGHT</div>
+                                <p id="demo-insight"></p>
+                            </div>
+                            <div class="demo-insight-block">
+                                <div class="demo-insight-title">EXAMPLE RECOMMENDED NEXT STEP</div>
+                                <p id="demo-action"></p>
+                            </div>
+                            <div class="demo-check-badge">
+                                <span aria-hidden="true">&#10003;</span>
+                                <span id="demo-check"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 VERIFIED VALIDATION EVIDENCE -->
+        <section id="validation" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="pixel-label pixel-label--sage">06 &middot; THE VALIDATION</span>
+                    <h2>Verified Testing &amp; Engineering Evidence</h2>
+                    <p class="section-lead">
+                        All figures below come directly from BIZMIND's documented V1.4–V1.6.4 local verification logs
+                        using synthetic test fixtures—<strong>not</strong> real client revenue outcomes.
+                    </p>
+                </div>
+
+                <div class="evidence-grid">
+                    <div class="evidence-stat">
+                        <div class="evidence-stat-num">231 + 12</div>
+                        <strong>Backend Tests Passed</strong>
+                        <p style="font-size:0.85rem; margin-top:0.25rem;">231 SQLite tests (4,992 assertions) and 12 dedicated MariaDB integration tests (243 assertions).</p>
+                    </div>
+                    <div class="evidence-stat">
+                        <div class="evidence-stat-num">50 + 29</div>
+                        <strong>Frontend &amp; Office Tests</strong>
+                        <p style="font-size:0.85rem; margin-top:0.25rem;">50 Vitest UI/export tests plus 29 Pixel Office pathfinding, depth, and 15-minute stress tests.</p>
+                    </div>
+                    <div class="evidence-stat">
+                        <div class="evidence-stat-num">20 + 20</div>
+                        <strong>CSV Format Fixtures Verified</strong>
+                        <p style="font-size:0.85rem; margin-top:0.25rem;">20 repository regression cases plus 20 messy real-world-style fixtures (UTF-16, Windows-1252, Tagalog headers, payroll rejection).</p>
+                    </div>
+                    <div class="evidence-stat">
+                        <div class="evidence-stat-num">21 Checks</div>
+                        <strong>Automated Report Validator</strong>
+                        <p style="font-size:0.85rem; margin-top:0.25rem;">Checks evidence IDs, review schedule chronology, unit precision, and non-causal language before publication.</p>
+                    </div>
+                </div>
+
+                <div class="evidence-table-wrap">
+                    <table class="evidence-table">
+                        <thead>
+                            <tr>
+                                <th>Validation Area</th>
+                                <th>What Was Tested (Synthetic Fixtures)</th>
+                                <th>Documented Result</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Multi-Year Financial Reconciliation</strong></td>
+                                <td>Copperline 60-month summary CSV (734 rows, 3 channels, 5 categories)</td>
+                                <td>Reconciled gross-to-net revenue (USD 7,035,620.23), discounts, returns, COGS, contribution profit, and 7-model rolling holdout forecasts across 33 cutoffs.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Privacy-Safe Account Analysis</strong></td>
+                                <td>Clifton 5-year invoice &amp; credit CSV (4,524 documents, 393 accounts)</td>
+                                <td>Isolated a single declining account (GBP &minus;171,621.57) against +GBP 57,630.28 growth elsewhere while keeping raw customer IDs private via keyed hashes.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Data Quality &amp; Encoding Guards</strong></td>
+                                <td>CafeLuna Windows-1252, BayanMart Filipino <code>Diskwento</code> %, NoodleHouse ambiguous dates, StockRoom inventory</td>
+                                <td>Detected encodings, mapped percentage aliases accurately, paused ambiguous dates for clarification, and rejected unsupported non-sales files with zero committed rows.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>AI Failure Recovery</strong></td>
+                                <td>Run #96 response validation failure &amp; mocked HTTP 429/503/timeout/invalid-JSON faults</td>
+                                <td>Added safe failure diagnostics, backoff respecting retry headers, strict credential scrubbing, and one-click compatible stage resumption without duplicating published reports.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>A4 Print &amp; Browser QA</strong></td>
+                                <td>Headless Chrome checks on Light/Dark themes, CSV/JSON exports, and 3 A4 PDF report modes</td>
+                                <td>22 / 22 checks passed with 0 console/HTTP errors, 0px horizontal overflow, and clean paginated A4 PDF footers.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 07 LIMITATIONS & 08 LEARNINGS -->
+        <section id="limitations" class="section">
+            <div class="container">
+                <div class="two-col-cards">
+                    <div class="office-card" style="padding: 1.85rem;">
+                        <span class="pixel-label pixel-label--amber">07 &middot; HONEST LIMITATIONS</span>
+                        <h3>What BIZMIND V1 Cannot Reliably Determine</h3>
+                        <ul class="check-list check-list--amber">
+                            <li><strong>Sales CSV scope only:</strong> Operating expenses, payroll, rent, inventory stock counts, and cash-flow ledgers live outside sales exports—so gross profit and after-shipping profit are never presented as net profit.</li>
+                            <li><strong>Historical extrapolation only:</strong> Statistical forecasts project past patterns and require minimum consecutive confirmed history; they cannot predict external shocks or guarantee future sales.</li>
+                            <li><strong>Human decisions remain mandatory:</strong> AI-generated recommendations vary across models and providers and are strictly decision support—not accounting audits or financial advice.</li>
+                            <li><strong>Self-hosted / local maturity:</strong> V1.6.4 works end-to-end locally with Mock, Gemini, or OpenAI BYOK credentials; hosted public multi-tenant cloud deployment and Excel/PDF ingestion are planned for V2.</li>
+                        </ul>
+                    </div>
+
+                    <div id="learnings" class="office-card" style="padding: 1.85rem;">
+                        <span class="pixel-label pixel-label--blue">08 &middot; WHAT I LEARNED &amp; IMPROVED</span>
+                        <h3>Key Engineering Lessons During Development</h3>
+                        <ul class="check-list">
+                            <li><strong>Precision beats convenience:</strong> Switching revenue/margin math to exact decimal arithmetic and strict header precedence eliminated subtle misclassifications discovered during acceptance audits.</li>
+                            <li><strong>Freshness has multiple meanings:</strong> Learning to separate dataset calendar age from forecast cutoff lag prevented old exports from looking misleadingly "fresh."</li>
+                            <li><strong>Guardrails belong in deterministic code:</strong> Adding non-causal language checks and pinned snapshot versions stopped historical reports from drifting or overclaiming root causes.</li>
+                            <li><strong>Failure paths matter as much as happy paths:</strong> Hardening retry advice, credential redaction, and safe stage resumption turned fragile AI calls into an inspectable workflow.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Technical Stack Reference (Secondary) -->
+                <div class="office-card" style="padding: 1.85rem; margin-top: 1.75rem;">
+                    <span class="pixel-label">TECHNICAL ARCHITECTURE REFERENCE</span>
+                    <h3 style="margin-bottom: 0.75rem;">Stack &amp; Key Components</h3>
+                    <div class="tech-pills" style="margin-bottom: 1rem;">
+                        <span class="mono-tag">PHP 8.3+</span>
+                        <span class="mono-tag">Laravel 13</span>
+                        <span class="mono-tag">Inertia 3</span>
+                        <span class="mono-tag">React 19</span>
+                        <span class="mono-tag">TypeScript 5.7</span>
+                        <span class="mono-tag">Tailwind CSS 4</span>
+                        <span class="mono-tag">Phaser 3.90</span>
+                        <span class="mono-tag">brick/math</span>
+                        <span class="mono-tag">Chart.js</span>
+                        <span class="mono-tag">MariaDB / SQLite</span>
+                        <span class="mono-tag">Laravel Queues</span>
+                        <span class="mono-tag">Optional Reverb WebSockets</span>
+                        <span class="mono-tag">PHPUnit / Vitest / PHPStan</span>
+                    </div>
+                    <div class="btn-group">
+                        <a href="https://github.com/ivanleedorillo-ops/BIZMIND" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-primary btn-sm">Inspect Source Code on GitHub</a>
+                        <a href="https://ivanleedorillo-ops.github.io/BIZMIND/" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-secondary btn-sm">Open BIZMIND Showcase &nearr;</a>
+                        <a href="index.html#contact" class="btn btn-ghost btn-sm">Ask Ivan About BIZMIND</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <p style="font-weight: 700; color: var(--text-primary);">Ivan Lee Dorillo — Building Practical Digital Solutions.</p>
+                <p style="font-size: 0.86rem; color: var(--text-muted);">&copy; 2026 Ivan Lee Dorillo &middot; Imagine. Plan. Build.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">Back to Digital Office</a></li>
+                <li><a href="index.html#projects">All Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Accessible Screenshot Preview Modal -->
+    <div id="preview-modal" class="modal-backdrop" role="dialog" aria-modal="true"
+        aria-labelledby="preview-modal-title" hidden>
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <h3 id="preview-modal-title" style="margin:0;">Screenshot Preview</h3>
+                <button id="preview-modal-close" class="modal-close" type="button"
+                    aria-label="Close preview">&times;</button>
+            </div>
+            <img id="preview-modal-img" class="modal-image" src="" alt="">
+            <p id="preview-modal-caption" style="font-size: 0.9rem;"></p>
+        </div>
+    </div>
+
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+
+</html>

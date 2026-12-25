@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges" role="img" aria-label="Ivan Lee Dorillo Digital Office">
+  <!-- Warm wood framed pixel desk badge -->
+  <rect x="0" y="0" width="32" height="32" fill="#253247"/>
+  <rect x="2" y="2" width="28" height="28" fill="#F5F1E8"/>
+  <rect x="2" y="2" width="28" height="4" fill="#B98B62"/>
+  <rect x="4" y="3" width="2" height="2" fill="#FFFDF7"/>
+  <rect x="8" y="3" width="2" height="2" fill="#91AD88"/>
+  <!-- Pixel computer monitor -->
+  <rect x="7" y="9" width="18" height="12" fill="#253247"/>
+  <rect x="9" y="11" width="14" height="8" fill="#6578C8"/>
+  <!-- Tiny rising pixel bar chart on screen -->
+  <rect x="11" y="16" width="2" height="2" fill="#FFFDF7"/>
+  <rect x="14" y="14" width="2" height="4" fill="#91AD88"/>
+  <rect x="17" y="12" width="2" height="6" fill="#F5D38E"/>
+  <rect x="20" y="13" width="2" height="5" fill="#FFFDF7"/>
+  <!-- Monitor stand + warm oak desk -->
+  <rect x="14" y="21" width="4" height="2" fill="#253247"/>
+  <rect x="11" y="23" width="10" height="2" fill="#637D9C"/>
+  <rect x="4" y="25" width="24" height="3" fill="#B98B62"/>
+</svg>
