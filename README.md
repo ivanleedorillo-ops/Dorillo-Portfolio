@@ -1,63 +1,25 @@
-# Dorillo Portfolio V2.0 — The Digital Office of Ivan Lee Dorillo
+# Dorillo Portfolio (V3.2)
 
-Personal portfolio website for **Ivan Lee Dorillo** — *Building Practical Digital Solutions. Imagine. Plan. Build.*
+Personal portfolio website of **Ivan Lee Dorillo** — *Building Practical Digital Solutions. Imagine. Plan. Build.*
 
-Designed as a warm, friendly, pixel-inspired Digital Office focused on practical problems solved, featuring a dedicated evidence-based case study for **BIZMIND**, a filterable project library, team contributions, a planning whiteboard, an Office Staff ID card, and a GitHub Pages-compatible Reception Desk contact form.
+- **Live Site:** https://ivanleedorillo-ops.github.io/Dorillo-Portfolio/
+- **GitHub:** https://github.com/ivanleedorillo-ops
+- **Flagship Project:** [BIZMIND](https://github.com/ivanleedorillo-ops/BIZMIND)
 
-## Structure
+## Highlights
+- **Interactive Problem → Build → Solution Hero Workspace** (`assets/js/hero-workspace.js`, `assets/css/workspace-motion.css`): Code-built 3-stage interactive workspace illustrating messy data, structured logic, and clear dashboard results with manual stage selection, keyboard navigation, and zero layout shift.
+- **BIZMIND Flagship Showcase & Case Study** (`index.html`, `bizmind.html`): Authentic BIZMIND Pixel Office & dashboard previews, click-to-expand lightbox, illustrative precomputed sample explorer, and dedicated evidence-based case study.
+- **Curated Project Discovery**: Highlights **BIZMIND**, **HorizonBias**, and **HorizonDownload** in Featured Projects by default, with `Show All Projects (7)` (including **ResearchVault**, **SecretWall**, **Craigslist Redesign**, and **PHP Learning Journey**), category filters, and a dedicated **Projects I Contributed To** gallery (**Corner Cravings** and **Ohana Biz**).
+- **Aligned How I Work Timeline & Scroll Motion** (`assets/js/scroll-animations.js`): Clean marker-to-marker timeline connectors on both desktop and mobile, progressive-enhancement scroll reveals (`transform` + `opacity`), active sticky navigation indicators, Daytime/Nighttime theming, and `prefers-reduced-motion` support.
+- **Static GitHub Pages Ready**: Zero build step, clean ES modules, accessible modals, and FormSubmit AJAX contact form with `mailto:` fallback.
 
-```text
-.
-|-- index.html                 # Main Digital Office portfolio
-|-- bizmind.html               # Dedicated BIZMIND Case Study page
-|-- favicon.svg                # Pixel desk badge icon
-|-- robots.txt                 # Search crawler rules
-|-- sitemap.xml                # Canonical URLs for GitHub Pages
-|-- .nojekyll                  # Static serving marker for GitHub Pages
-|-- contact.php                # Legacy local XAMPP script (unused on GitHub Pages)
-|-- assets/
-|   |-- css/
-|   |   |-- style.css          # Daytime & Nighttime Office design tokens, layout, UI
-|   |   `-- pixel-office.css   # Interactive pixel office, pipeline, and agent styles
-|   |-- js/
-|   |   |-- main.js            # Theme, nav, BIZMIND demo, project filters, modal, contact form
-|   |   |-- pixel-office.js    # Interactive HTML5 canvas pixel office + mobile vignette
-|   |   `-- bizmind-visuals.js # Pixel mini-illustrations for BIZMIND stages & 5 agents
-|   `-- images/
-|       |-- og-preview.png     # Open Graph social sharing preview (1200x630)
-|       |-- profile/           # Personal portrait (.webp)
-|       |-- projects/          # Optimized project screenshots (.webp)
-|       `-- bizmind/           # First-party Apache-2.0 synthetic BIZMIND captures (.webp)
-`-- tests/
-    `-- verify-portfolio.mjs   # Automated Node verification & regression suite
-```
-
-## Run Locally
-
-Because the site uses native ES modules (`<script type="module">`), serve it over HTTP rather than opening `file://` directly:
-
-### Option A — Node.js / Python static server (recommended)
-
+## Local Preview
 ```powershell
-# Using Python (built-in)
 python -m http.server 8080
-# Open http://127.0.0.1:8080/
 ```
+Open `http://127.0.0.1:8080/` in your browser.
 
-### Option B — XAMPP Apache
-
-Place the repository inside `C:\xampp\htdocs\Dorillo-Portfolio`, start Apache, and open:
-
-```text
-http://localhost/Dorillo-Portfolio/
-```
-
-## Run Automated Tests
-
+## Automated Checks
 ```powershell
 node --test tests/verify-portfolio.mjs
 ```
-
-## Deploy to GitHub Pages
-
-This repository is zero-build static HTML/CSS/JS and deploys directly from the `main` branch root on GitHub Pages (`https://ivanleedorillo-ops.github.io/Dorillo-Portfolio/`). All internal links and assets use relative paths so sub-path hosting works cleanly.

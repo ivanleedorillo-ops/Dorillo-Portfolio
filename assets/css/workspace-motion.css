@@ -1,0 +1,710 @@
+/* ==========================================================================
+   HERO INTERACTIVE WORKSPACE (PROBLEM -> BUILD -> SOLUTION)
+   & COORDINATED SCROLL-MOTION SYSTEM (V3.2)
+   ========================================================================== */
+
+.hero-workspace-col {
+    min-width: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.workspace-card {
+    width: 100%;
+    max-width: 560px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-card);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    min-width: 0;
+}
+
+/* Friendly digital workspace header */
+.ws-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.65rem 0.85rem;
+    background-color: var(--bg-surface-alt);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.ws-title-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-width: 0;
+}
+
+.ws-dots {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.ws-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 1px;
+    background-color: var(--border-card);
+}
+
+.ws-dot--sage {
+    background-color: var(--accent-primary);
+}
+
+.ws-dot--wood {
+    background-color: var(--accent-wood);
+}
+
+.ws-topbar-label {
+    font-family: var(--font-pixel);
+    font-size: 0.56rem;
+    letter-spacing: 0.02em;
+    color: var(--text-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ws-topbar-right {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex-shrink: 0;
+}
+
+.ws-step-counter {
+    display: none;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.ws-play-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    min-height: 28px;
+    padding: 0.18rem 0.5rem;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-card);
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: border-color var(--transition-fast), color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.ws-play-btn:hover {
+    border-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.ws-play-btn[aria-pressed="true"] {
+    background-color: var(--accent-primary-soft);
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+
+/* Interactive 3-stage selector bar */
+.ws-stepper {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.35rem;
+    padding: 0.65rem 0.85rem 0.55rem;
+    background-color: var(--bg-surface);
+}
+
+.ws-stage-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.32rem;
+    min-height: 38px;
+    padding: 0.38rem 0.45rem;
+    background-color: var(--bg-inset);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    min-width: 0;
+    transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.ws-stage-btn:hover {
+    border-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.ws-stage-btn[aria-selected="true"] {
+    background-color: var(--accent-primary);
+    color: var(--accent-primary-text);
+    border-color: var(--accent-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.ws-stage-num {
+    font-family: var(--font-pixel);
+    font-size: 0.58rem;
+    opacity: 0.85;
+}
+
+/* GPU-only progress rail */
+.ws-progress-track {
+    height: 3px;
+    width: 100%;
+    background-color: var(--border-subtle);
+    overflow: hidden;
+}
+
+.ws-progress-fill {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: var(--accent-primary);
+    transform-origin: left center;
+    transform: scaleX(0.3333);
+    transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Zero-CLS stacked viewport: all 3 stages share grid cell 1/1 */
+.ws-viewport {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0.95rem 0.85rem 1rem;
+    background-color: var(--bg-surface);
+}
+
+.ws-panel {
+    grid-area: 1 / 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translate3d(0, 8px, 0);
+    transition:
+        opacity 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0ms linear 320ms;
+}
+
+.ws-panel.is-active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translate3d(0, 0, 0);
+    transition:
+        opacity 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0ms linear 0ms;
+}
+
+.ws-panel-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.35rem 0.6rem;
+}
+
+.ws-stage-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-family: var(--font-pixel);
+    font-size: 0.58rem;
+    letter-spacing: 0.04em;
+    padding: 0.22rem 0.48rem;
+    border-radius: 4px;
+}
+
+.ws-stage-kicker--problem {
+    background-color: var(--accent-amber-soft);
+    color: var(--accent-amber);
+}
+
+.ws-stage-kicker--build {
+    background-color: var(--accent-blue-soft);
+    color: var(--accent-blue);
+}
+
+.ws-stage-kicker--solution {
+    background-color: var(--accent-primary-soft);
+    color: var(--accent-primary);
+}
+
+.ws-panel-sub {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+/* Stage 1: Problem — Unorganized Data Rows */
+.ws-row-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.ws-data-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    padding: 0.62rem 0.72rem;
+    background-color: var(--bg-inset);
+    border: 1px dashed var(--border-card);
+    border-radius: var(--radius-sm);
+    min-width: 0;
+    transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ws-data-row-main {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+.ws-file-name {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ws-row-note {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    line-height: 1.35;
+}
+
+.ws-status-pill {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0.2rem 0.48rem;
+    border-radius: 999px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.ws-status-pill--amber {
+    background-color: var(--accent-amber-soft);
+    color: var(--accent-amber);
+}
+
+.ws-status-pill--wood {
+    background-color: var(--accent-wood-soft);
+    color: var(--accent-wood-dark);
+}
+
+.ws-status-pill--muted {
+    background-color: var(--bg-surface-alt);
+    color: var(--text-muted);
+}
+
+/* Stage 2: Build — Code + Structured Pipeline */
+.ws-code-panel {
+    background-color: var(--bg-inset);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 0.68rem 0.78rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    line-height: 1.65;
+    color: var(--text-primary);
+    overflow-x: auto;
+}
+
+.ws-code-line {
+    display: flex;
+    align-items: baseline;
+    gap: 0.55rem;
+    white-space: nowrap;
+}
+
+.ws-line-no {
+    color: var(--text-muted);
+    font-size: 0.68rem;
+    user-select: none;
+    flex-shrink: 0;
+}
+
+.ws-code-fn {
+    color: var(--accent-primary);
+    font-weight: 700;
+}
+
+.ws-code-arrow {
+    color: var(--accent-wood-dark);
+}
+
+.ws-code-out {
+    color: var(--text-secondary);
+}
+
+.ws-pipe-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.48rem;
+}
+
+.ws-pipe-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.ws-pipe-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.ws-pipe-state {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--accent-primary);
+}
+
+.ws-pipe-bar {
+    height: 6px;
+    width: 100%;
+    background-color: var(--bg-surface-alt);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.ws-pipe-fill {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: var(--accent-primary);
+    border-radius: 999px;
+    transform-origin: left center;
+    transform: scaleX(0);
+    transition: transform 560ms cubic-bezier(0.22, 1, 0.36, 1) var(--pipe-delay, 0ms);
+}
+
+.ws-panel.is-active .ws-pipe-fill {
+    transform: scaleX(1);
+}
+
+/* Stage 3: Solution — Mini Dashboard & Animated Bar Chart */
+.ws-kpi-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.45rem;
+}
+
+.ws-kpi-tile {
+    background-color: var(--bg-inset);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 0.55rem 0.6rem;
+    min-width: 0;
+}
+
+.ws-kpi-label {
+    font-size: 0.66rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    display: block;
+}
+
+.ws-kpi-val {
+    font-family: var(--font-mono);
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    display: block;
+    margin-top: 0.1rem;
+}
+
+.ws-kpi-val--accent {
+    color: var(--accent-primary);
+}
+
+.ws-chart-card {
+    background-color: var(--bg-inset);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 0.65rem 0.72rem 0.55rem;
+}
+
+.ws-chart-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.45rem;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+}
+
+.ws-chart-tag {
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    color: var(--text-muted);
+}
+
+.ws-mini-bars {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: end;
+    gap: 0.45rem;
+    height: 74px;
+    padding-top: 0.35rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.ws-mini-bar-wrap {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.ws-mini-bar {
+    width: 100%;
+    max-width: 34px;
+    height: var(--bar-h, 50%);
+    background-color: var(--accent-primary);
+    border-radius: 3px 3px 0 0;
+    transform-origin: bottom center;
+    transform: scaleY(0.15);
+    opacity: 0.65;
+    transition:
+        transform 480ms cubic-bezier(0.22, 1, 0.36, 1) var(--bar-delay, 0ms),
+        opacity 320ms ease var(--bar-delay, 0ms);
+}
+
+.ws-mini-bar--highlight {
+    background-color: var(--accent-wood);
+}
+
+.ws-panel.is-active .ws-mini-bar {
+    transform: scaleY(1);
+    opacity: 1;
+}
+
+.ws-mini-labels {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.45rem;
+    margin-top: 0.3rem;
+}
+
+.ws-mini-labels span {
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+/* Stage footer summary bar */
+.ws-foot-note {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 0.7rem;
+    background-color: var(--bg-surface-alt);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+.ws-foot-note--solution {
+    background-color: var(--accent-primary-soft);
+    border-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.ws-foot-pip {
+    width: 7px;
+    height: 7px;
+    border-radius: 1px;
+    background-color: var(--accent-primary);
+    flex-shrink: 0;
+}
+
+.ws-foot-pip--amber {
+    background-color: var(--accent-amber);
+}
+
+.ws-foot-pip--blue {
+    background-color: var(--accent-blue);
+}
+
+/* Subtle pixel corner pins on About real photograph */
+.about-photo-wrap {
+    position: relative;
+}
+
+.pixel-pin {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background-color: var(--accent-primary);
+    z-index: 3;
+    pointer-events: none;
+}
+
+.pixel-pin--tl {
+    top: -4px;
+    left: -4px;
+}
+
+.pixel-pin--br {
+    bottom: -4px;
+    right: -4px;
+    background-color: var(--accent-wood);
+}
+
+/* ==========================================================================
+   COORDINATED SCROLL REVEALS & TIMELINE PROGRESSIVE ACTIVATION
+   Progressive enhancement: content stays visible if JS fails or is disabled.
+   ========================================================================== */
+
+.has-reveal [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+    transition:
+        opacity 520ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
+        transform 520ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms);
+}
+
+.has-reveal [data-reveal="scale"] {
+    transform: translate3d(0, 14px, 0) scale(0.985);
+}
+
+.has-reveal [data-reveal].is-revealed {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Animated demo chart bars inside BIZMIND showcase */
+.demo-bar {
+    transform-origin: bottom center;
+}
+
+/* Progressive scroll-driven workflow connector & marker highlights */
+.has-reveal .timeline .timeline-connector-fill {
+    transform: scaleY(0);
+}
+
+.timeline.is-timeline-active .timeline-connector-fill {
+    transform: scaleY(1);
+}
+
+.timeline.is-timeline-active .timeline-dot {
+    background-color: var(--accent-primary-soft);
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+    box-shadow: 0 0 0 3px var(--bg-canvas);
+}
+
+@media (min-width: 390px) {
+    .ws-topbar-label {
+        font-size: 0.6rem;
+        letter-spacing: 0.05em;
+    }
+
+    .ws-step-counter {
+        display: inline;
+    }
+}
+
+@media (min-width: 480px) {
+    .ws-topbar,
+    .ws-stepper {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .ws-viewport {
+        padding: 1.05rem 1rem 1.1rem;
+    }
+
+    .ws-stage-btn {
+        font-size: 0.83rem;
+        padding: 0.42rem 0.65rem;
+    }
+
+    .ws-data-row:nth-child(2) {
+        transform: translateX(4px);
+    }
+
+    .ws-data-row:nth-child(3) {
+        transform: translateX(-3px);
+    }
+}
+
+@media (min-width: 1024px) {
+    .has-reveal .timeline .timeline-connector-fill {
+        transform-origin: left center;
+        transform: scaleX(0);
+    }
+
+    .timeline.is-timeline-active .timeline-connector-fill {
+        transform: scaleX(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .has-reveal [data-reveal],
+    .has-reveal [data-reveal="scale"] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .ws-panel,
+    .ws-progress-fill,
+    .ws-pipe-fill,
+    .ws-mini-bar,
+    .timeline-connector-fill,
+    .timeline-dot {
+        transition: none;
+    }
+
+    .ws-panel.is-active .ws-pipe-fill,
+    .ws-panel.is-active .ws-mini-bar,
+    .has-reveal .timeline .timeline-connector-fill {
+        transform: none;
+        opacity: 1;
+    }
+
+    .timeline .timeline-dot {
+        background-color: var(--accent-primary-soft);
+    }
+}

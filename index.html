@@ -6,26 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ivan Lee Dorillo | Digital Developer &amp; Practical Web Solutions</title>
     <meta name="description"
-        content="Explore Ivan Lee Dorillo's portfolio of practical web applications, AI-assisted business analytics, and digital solutions, including BIZMIND.">
+        content="Explore Ivan Lee Dorillo's portfolio of practical web applications, workflow tools, and BIZMIND business analytics.">
     <link rel="canonical" href="https://ivanleedorillo-ops.github.io/Dorillo-Portfolio/">
 
-    <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ivanleedorillo-ops.github.io/Dorillo-Portfolio/">
     <meta property="og:title" content="Ivan Lee Dorillo | Digital Developer &amp; Practical Web Solutions">
     <meta property="og:description"
-        content="Welcome to Ivan Lee Dorillo's Digital Office. Practical web tools, workflow solutions, and BIZMIND business analytics. Imagine. Plan. Build.">
+        content="From business insights to web applications, I turn ideas into practical digital solutions. Imagine. Plan. Build.">
     <meta property="og:image"
         content="https://ivanleedorillo-ops.github.io/Dorillo-Portfolio/assets/images/og-preview.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ivan Lee Dorillo | Digital Developer &amp; Practical Web Solutions">
-    <meta name="twitter:description"
-        content="Building practical digital solutions — web applications, workflow tools, and BIZMIND analytics.">
-    <meta name="twitter:image"
-        content="https://ivanleedorillo-ops.github.io/Dorillo-Portfolio/assets/images/og-preview.png">
 
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <meta name="theme-color" content="#F5F1E8">
+    <meta name="theme-color" content="#F4F1EA">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +28,7 @@
         rel="stylesheet">
 
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/pixel-office.css">
+    <link rel="stylesheet" href="assets/css/workspace-motion.css">
 
     <script>
         (function () {
@@ -55,48 +49,45 @@
 
     <header class="site-header">
         <div class="container nav-inner">
-            <a href="#home" class="brand-link" aria-label="Ivan Lee Dorillo — Digital Office Home">
-                <img src="favicon.svg" alt="" class="brand-mark" width="34" height="34">
-                <span class="brand-text">
-                    <span class="brand-name">Ivan Lee Dorillo</span>
-                    <span class="brand-sub">DIGITAL OFFICE</span>
-                </span>
+            <a href="#home" class="brand-link" aria-label="Ivan Lee Dorillo Home">
+                <img src="favicon.svg" alt="" class="brand-mark" width="30" height="30">
+                <span class="brand-name">Ivan Lee Dorillo</span>
             </a>
 
             <nav aria-label="Primary Navigation">
                 <ul class="nav-links" id="primary-navigation">
-                    <li><a href="#home">Home</a></li>
+                    <li><a href="#home" class="is-active" aria-current="location">Home</a></li>
                     <li><a href="#bizmind">BIZMIND</a></li>
                     <li><a href="#projects">Projects</a></li>
-                    <li><a href="#process">How I Work</a></li>
+                    <li><a href="#process">Process</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
 
             <div class="nav-actions">
-                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch office lighting mode"
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch lighting mode"
                     aria-pressed="false">
                     <span class="icon-day" aria-hidden="true">
-                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                             <circle cx="12" cy="12" r="4"></circle>
                             <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" />
                         </svg>
                     </span>
                     <span class="icon-night" aria-hidden="true">
-                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                         </svg>
                     </span>
-                    <span class="theme-label-light">Night Office</span>
-                    <span class="theme-label-dark">Day Office</span>
+                    <span class="theme-label-light">Night</span>
+                    <span class="theme-label-dark">Day</span>
                 </button>
 
                 <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Open navigation menu"
                     aria-controls="primary-navigation" aria-expanded="false">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
                         stroke-linecap="round">
                         <line x1="3" y1="6" x2="21" y2="6"></line>
                         <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -109,380 +100,404 @@
 
     <main id="main-content">
         <!-- =================================================================
-             HERO — WELCOME TO MY DIGITAL OFFICE
+             HERO — CLEAN INTRO + INTERACTIVE PROBLEM -> BUILD -> SOLUTION WORKSPACE
              ================================================================= -->
         <section id="home" class="hero">
             <div class="container hero-grid">
-                <div class="hero-copy">
-                    <span class="hero-greeting">
-                        <span class="status-dot" aria-hidden="true"></span>
-                        WELCOME TO MY DIGITAL OFFICE
-                    </span>
-
-                    <h1 class="hero-title">
-                        Hi, I'm Ivan. I build digital tools that <span class="accent-underline">solve real problems</span>.
-                    </h1>
-
-                    <p class="hero-lead">
-                        From business analytics to practical web applications, I turn ideas and complicated workflows
-                        into useful digital experiences — designed to save time, organize messy information, and make
-                        day-to-day operations clearer.
+                <div class="hero-copy" data-reveal-stagger>
+                    <span class="eyebrow" data-reveal>HELLO, I'M IVAN</span>
+                    <h1 data-reveal>I Build Digital Tools That Solve Real Problems.</h1>
+                    <p class="lead" data-reveal>
+                        From business insights to web applications, I turn ideas into practical digital solutions.
                     </p>
-
-                    <div class="hero-motto">
-                        <span>Ivan Lee Dorillo — Building Practical Digital Solutions.</span>
-                        <strong>IMAGINE. PLAN. BUILD.</strong>
-                    </div>
-
-                    <div class="btn-group">
+                    <div class="hero-cta-row" data-reveal>
                         <a href="#projects" class="btn btn-primary">Explore My Work</a>
                         <a href="#contact" class="btn btn-secondary">Let's Talk</a>
-                        <a href="#bizmind" class="hero-tertiary-link">See BIZMIND &rarr;</a>
-                    </div>
-
-                    <div class="hero-trust-row" aria-label="Quick profile highlights">
-                        <span>&#9642; IT Student &amp; Independent Builder</span>
-                        <span>&#9642; Bulacan, Philippines</span>
-                        <span>&#9642; Real Projects &amp; Verified Evidence</span>
+                        <a href="#bizmind" class="btn-link">Meet BIZMIND &rarr;</a>
                     </div>
                 </div>
 
-                <!-- Interactive Pixel Office Scene -->
-                <div class="office-stage-shell" aria-label="Interactive Pixel Office of Ivan Lee Dorillo">
-                    <div class="office-topbar">
-                        <span class="office-title-chip">
-                            <span aria-hidden="true">&#9635;</span>
-                            IVAN'S DESK &middot; INTERACTIVE ROOM
-                        </span>
-                        <div class="office-controls">
-                            <button id="office-motion-toggle" class="office-mini-btn" type="button"
-                                aria-pressed="false">Pause Motion</button>
+                <!-- Interactive Code-Built Digital Workspace (Problem -> Build -> Solution) -->
+                <div class="hero-workspace-col" data-reveal="scale">
+                    <div id="hero-workspace" class="workspace-card" data-active-stage="problem"
+                        aria-label="Interactive problem-solving workspace showing Problem, Build, and Solution stages">
+                        <div class="ws-topbar">
+                            <div class="ws-title-group">
+                                <span class="ws-dots" aria-hidden="true">
+                                    <span class="ws-dot ws-dot--sage"></span>
+                                    <span class="ws-dot ws-dot--wood"></span>
+                                    <span class="ws-dot"></span>
+                                </span>
+                                <span class="ws-topbar-label">PROBLEM &rarr; BUILD &rarr; SOLUTION</span>
+                            </div>
+                            <div class="ws-topbar-right">
+                                <span id="ws-step-counter" class="ws-step-counter" aria-live="polite">01 / 03</span>
+                                <button id="ws-play-toggle" class="ws-play-btn" type="button" aria-pressed="true"
+                                    aria-label="Pause automatic stage cycle">Pause</button>
+                            </div>
                         </div>
-                    </div>
 
-                    <div class="office-canvas-wrap">
-                        <canvas id="pixel-office-canvas" class="office-canvas" width="320" height="210"
-                            aria-label="Cozy pixel-art office showing Ivan typing at a wooden desk beside a glowing BIZMIND monitor, bookshelf, planning whiteboard, window, mailbox, potted plant, coffee mug, and visiting black cat."></canvas>
-                        <div id="office-hotspots" class="office-hotspots" aria-label="Interactive office stations"></div>
-                    </div>
+                        <div class="ws-stepper" role="tablist" aria-label="Choose workflow stage">
+                            <button id="ws-tab-problem" type="button" class="ws-stage-btn" role="tab"
+                                aria-selected="true" aria-controls="ws-panel-problem" data-ws-stage="problem"
+                                tabindex="0">
+                                <span class="ws-stage-num" aria-hidden="true">01</span>
+                                <span>Problem</span>
+                            </button>
+                            <button id="ws-tab-build" type="button" class="ws-stage-btn" role="tab"
+                                aria-selected="false" aria-controls="ws-panel-build" data-ws-stage="build"
+                                tabindex="-1">
+                                <span class="ws-stage-num" aria-hidden="true">02</span>
+                                <span>Build</span>
+                            </button>
+                            <button id="ws-tab-solution" type="button" class="ws-stage-btn" role="tab"
+                                aria-selected="false" aria-controls="ws-panel-solution" data-ws-stage="solution"
+                                tabindex="-1">
+                                <span class="ws-stage-num" aria-hidden="true">03</span>
+                                <span>Solution</span>
+                            </button>
+                        </div>
 
-                    <div id="office-tooltip" class="office-tooltip" aria-live="polite"></div>
+                        <div class="ws-progress-track" aria-hidden="true">
+                            <span id="ws-progress-fill" class="ws-progress-fill"></span>
+                        </div>
 
-                    <div id="office-tip-toast" class="office-tip-toast" role="status" aria-live="polite" hidden>
-                        <span id="office-tip-text"></span>
-                        <button id="office-tip-close" class="office-tip-close" type="button"
-                            aria-label="Dismiss office note">&times;</button>
-                    </div>
+                        <div class="ws-viewport">
+                            <!-- Stage 1: Problem -->
+                            <div id="ws-panel-problem" class="ws-panel is-active" role="tabpanel"
+                                aria-labelledby="ws-tab-problem" aria-hidden="false" data-ws-panel="problem">
+                                <div class="ws-panel-head">
+                                    <span class="ws-stage-kicker ws-stage-kicker--problem">01 &middot; PROBLEM</span>
+                                    <span class="ws-panel-sub">Unorganized business info</span>
+                                </div>
 
-                    <div class="office-station-bar" aria-label="Quick jump office stations">
-                        <span class="station-bar-label">VISIT STATION:</span>
-                        <a href="#bizmind" class="station-chip">Computer &rarr; BIZMIND</a>
-                        <a href="#projects" class="station-chip">Bookshelf &rarr; Projects</a>
-                        <a href="#process" class="station-chip">Whiteboard &rarr; Process</a>
-                        <a href="#about" class="station-chip">Ivan &rarr; About</a>
-                        <a href="#contact" class="station-chip">Mailbox &rarr; Contact</a>
+                                <div class="ws-row-stack">
+                                    <div class="ws-data-row">
+                                        <div class="ws-data-row-main">
+                                            <span class="ws-file-name">sales_oct_FINAL_v3.csv</span>
+                                            <span class="ws-row-note">312 rows &middot; missing totals</span>
+                                        </div>
+                                        <span class="ws-status-pill ws-status-pill--amber">Unchecked</span>
+                                    </div>
+                                    <div class="ws-data-row">
+                                        <div class="ws-data-row-main">
+                                            <span class="ws-file-name">customer_tracker.xlsx</span>
+                                            <span class="ws-row-note">Duplicates across tabs</span>
+                                        </div>
+                                        <span class="ws-status-pill ws-status-pill--wood">Manual</span>
+                                    </div>
+                                    <div class="ws-data-row">
+                                        <div class="ws-data-row-main">
+                                            <span class="ws-file-name">weekly_notes.txt</span>
+                                            <span class="ws-row-note">Unclear what changed</span>
+                                        </div>
+                                        <span class="ws-status-pill ws-status-pill--muted">Unclear</span>
+                                    </div>
+                                </div>
+
+                                <div class="ws-foot-note">
+                                    <span class="ws-foot-pip ws-foot-pip--amber" aria-hidden="true"></span>
+                                    <span>Key answers stay buried in messy spreadsheets.</span>
+                                </div>
+                            </div>
+
+                            <!-- Stage 2: Build -->
+                            <div id="ws-panel-build" class="ws-panel" role="tabpanel"
+                                aria-labelledby="ws-tab-build" aria-hidden="true" data-ws-panel="build">
+                                <div class="ws-panel-head">
+                                    <span class="ws-stage-kicker ws-stage-kicker--build">02 &middot; BUILD</span>
+                                    <span class="ws-panel-sub">Functional workflow</span>
+                                </div>
+
+                                <div class="ws-code-panel" aria-label="Simplified workflow logic">
+                                    <div class="ws-code-line">
+                                        <span class="ws-line-no">01</span>
+                                        <span class="ws-code-fn">clean(rows)</span>
+                                        <span class="ws-code-arrow">&rarr;</span>
+                                        <span class="ws-code-out">312 verified</span>
+                                    </div>
+                                    <div class="ws-code-line">
+                                        <span class="ws-line-no">02</span>
+                                        <span class="ws-code-fn">check(math)</span>
+                                        <span class="ws-code-arrow">&rarr;</span>
+                                        <span class="ws-code-out">exact totals</span>
+                                    </div>
+                                    <div class="ws-code-line">
+                                        <span class="ws-line-no">03</span>
+                                        <span class="ws-code-fn">build(view)</span>
+                                        <span class="ws-code-arrow">&rarr;</span>
+                                        <span class="ws-code-out">plain summary</span>
+                                    </div>
+                                </div>
+
+                                <div class="ws-pipe-list">
+                                    <div class="ws-pipe-item">
+                                        <div class="ws-pipe-meta">
+                                            <span>Data Cleanup</span>
+                                            <span class="ws-pipe-state">100%</span>
+                                        </div>
+                                        <div class="ws-pipe-bar">
+                                            <span class="ws-pipe-fill" style="--pipe-delay: 40ms;"></span>
+                                        </div>
+                                    </div>
+                                    <div class="ws-pipe-item">
+                                        <div class="ws-pipe-meta">
+                                            <span>Validation Checks</span>
+                                            <span class="ws-pipe-state">100%</span>
+                                        </div>
+                                        <div class="ws-pipe-bar">
+                                            <span class="ws-pipe-fill" style="--pipe-delay: 140ms;"></span>
+                                        </div>
+                                    </div>
+                                    <div class="ws-pipe-item">
+                                        <div class="ws-pipe-meta">
+                                            <span>Dashboard Output</span>
+                                            <span class="ws-pipe-state">Ready</span>
+                                        </div>
+                                        <div class="ws-pipe-bar">
+                                            <span class="ws-pipe-fill" style="--pipe-delay: 240ms;"></span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="ws-foot-note">
+                                    <span class="ws-foot-pip ws-foot-pip--blue" aria-hidden="true"></span>
+                                    <span>Clean logic replaces repetitive manual sorting.</span>
+                                </div>
+                            </div>
+
+                            <!-- Stage 3: Solution -->
+                            <div id="ws-panel-solution" class="ws-panel" role="tabpanel"
+                                aria-labelledby="ws-tab-solution" aria-hidden="true" data-ws-panel="solution">
+                                <div class="ws-panel-head">
+                                    <span class="ws-stage-kicker ws-stage-kicker--solution">03 &middot; SOLUTION</span>
+                                    <span class="ws-panel-sub">Simple dashboard</span>
+                                </div>
+
+                                <div class="ws-kpi-row">
+                                    <div class="ws-kpi-tile">
+                                        <span class="ws-kpi-label">Records</span>
+                                        <span class="ws-kpi-val">312</span>
+                                    </div>
+                                    <div class="ws-kpi-tile">
+                                        <span class="ws-kpi-label">Trend</span>
+                                        <span class="ws-kpi-val ws-kpi-val--accent">+18%</span>
+                                    </div>
+                                    <div class="ws-kpi-tile">
+                                        <span class="ws-kpi-label">Checks</span>
+                                        <span class="ws-kpi-val">Passed</span>
+                                    </div>
+                                </div>
+
+                                <div class="ws-chart-card">
+                                    <div class="ws-chart-top">
+                                        <span>Weekly Performance</span>
+                                        <span class="ws-chart-tag">Sample</span>
+                                    </div>
+                                    <div class="ws-mini-bars" role="img"
+                                        aria-label="Illustrative bar chart showing steady growth across five periods">
+                                        <div class="ws-mini-bar-wrap">
+                                            <span class="ws-mini-bar" style="--bar-h: 44%; --bar-delay: 40ms;"></span>
+                                        </div>
+                                        <div class="ws-mini-bar-wrap">
+                                            <span class="ws-mini-bar" style="--bar-h: 58%; --bar-delay: 100ms;"></span>
+                                        </div>
+                                        <div class="ws-mini-bar-wrap">
+                                            <span class="ws-mini-bar" style="--bar-h: 66%; --bar-delay: 160ms;"></span>
+                                        </div>
+                                        <div class="ws-mini-bar-wrap">
+                                            <span class="ws-mini-bar" style="--bar-h: 82%; --bar-delay: 220ms;"></span>
+                                        </div>
+                                        <div class="ws-mini-bar-wrap">
+                                            <span class="ws-mini-bar ws-mini-bar--highlight"
+                                                style="--bar-h: 94%; --bar-delay: 280ms;"></span>
+                                        </div>
+                                    </div>
+                                    <div class="ws-mini-labels" aria-hidden="true">
+                                        <span>W1</span>
+                                        <span>W2</span>
+                                        <span>W3</span>
+                                        <span>W4</span>
+                                        <span>Next</span>
+                                    </div>
+                                </div>
+
+                                <div class="ws-foot-note ws-foot-note--solution">
+                                    <span class="ws-foot-pip" aria-hidden="true"></span>
+                                    <span>Clear numbers and next steps ready for review.</span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- =================================================================
-             FLAGSHIP PROJECT — BIZMIND
+             FLAGSHIP PROJECT — VISUAL BIZMIND SHOWCASE + LIGHTBOX
              ================================================================= -->
-        <section id="bizmind" class="section">
+        <section id="bizmind" class="section section-alt">
             <div class="container">
-                <div class="section-header">
-                    <span class="pixel-label pixel-label--sage">FLAGSHIP PROJECT &middot; BUSINESS ANALYTICS</span>
-                    <h2>From Sales Records to Smarter Business Decisions.</h2>
-                    <p class="section-lead">
-                        BIZMIND is an AI-assisted business analytics and decision-support platform I built to help
-                        turn messy sales spreadsheets into understandable performance reports, rolling forecasts, and
-                        evidence-linked recommendations.
-                    </p>
+                <div class="section-head--row" data-reveal>
+                    <div>
+                        <span class="eyebrow">FEATURED PROJECT</span>
+                        <h2>BIZMIND &mdash; Turn Sales Data Into Clearer Decisions.</h2>
+                        <p class="lead" style="max-width: 56ch;">
+                            An AI-assisted platform that transforms sales records into understandable insights,
+                            forecasts, and reports.
+                        </p>
+                    </div>
+                    <div class="btn-group">
+                        <a href="bizmind.html" class="btn btn-primary">View Case Study</a>
+                        <a href="https://github.com/ivanleedorillo-ops/BIZMIND" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-secondary">Explore BIZMIND &nearr;</a>
+                    </div>
                 </div>
 
-                <div class="bizmind-banner">
-                    <!-- Top split: Problem-first overview + real synthetic screenshot -->
-                    <div class="bizmind-top">
-                        <div>
-                            <div class="bizmind-brand-row">
-                                <img src="assets/images/bizmind/bizmind-mark.svg" alt="BIZMIND logo mark" width="42"
-                                    height="42">
-                                <div>
-                                    <h3 style="margin-bottom: 0.1rem;">BIZMIND</h3>
-                                    <span class="mono-tag">Open-Source &middot; Apache 2.0 &middot; Locally Verified V1.6.4</span>
-                                </div>
-                            </div>
-
-                            <p style="margin-bottom: 1rem;">
-                                Many small and growing businesses record hundreds or thousands of sales across POS
-                                exports and spreadsheets—yet still struggle to see why revenue shifted, which products
-                                or accounts matter most, or what gaps exist in their records.
-                            </p>
-                            <p style="margin-bottom: 1.5rem;">
-                                BIZMIND separates <strong>exact financial math</strong> from <strong>AI-assisted
-                                    explanation</strong>: every total, margin, and forecast is calculated
-                                deterministically first, then reviewed by a structured five-agent workflow before a
-                                report is ever published.
-                            </p>
-
-                            <div class="btn-group">
-                                <a href="bizmind.html" class="btn btn-primary">Read Full Case Study</a>
-                                <a href="https://github.com/ivanleedorillo-ops/BIZMIND" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-secondary">Explore GitHub Repo</a>
-                                <a href="https://ivanleedorillo-ops.github.io/BIZMIND/" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-ghost">Public Showcase &nearr;</a>
-                            </div>
-                        </div>
-
-                        <div class="bizmind-preview-frame">
-                            <button type="button" style="border:0; padding:0; background:none; width:100%; cursor:zoom-in;"
-                                data-preview-src="assets/images/bizmind/hq-workspace-light.webp"
-                                data-preview-title="BIZMIND — AI Headquarters (Synthetic HarvestMart Demo)"
-                                data-preview-alt="Screenshot of BIZMIND AI Headquarters showing the isometric pixel office and five-agent workflow panel running on synthetic HarvestMart Demo data."
-                                data-preview-caption="Captured directly from BIZMIND running on synthetic HarvestMart Demo data (Apache-2.0 first-party project asset).">
-                                <img src="assets/images/bizmind/hq-workspace-light.webp"
-                                    alt="BIZMIND AI Headquarters isometric pixel office running on synthetic HarvestMart Demo data"
-                                    width="1440" height="864" loading="lazy" decoding="async">
-                            </button>
-                            <div class="bizmind-caption">
-                                <span>Actual BIZMIND capture (Synthetic HarvestMart Demo)</span>
-                                <span>Click image to enlarge</span>
-                            </div>
-                        </div>
+                <!-- Interactive Tabbed Visual Preview with Click-to-Expand Lightbox -->
+                <div class="showcase-frame" data-reveal="scale">
+                    <div class="showcase-tabs" role="tablist" aria-label="BIZMIND visual previews">
+                        <button type="button" class="showcase-tab" role="tab" aria-selected="true"
+                            data-showcase-tab="office">Pixel Office</button>
+                        <button type="button" class="showcase-tab" role="tab" aria-selected="false"
+                            data-showcase-tab="analytics">Sales Analytics</button>
+                        <button type="button" class="showcase-tab" role="tab" aria-selected="false"
+                            data-showcase-tab="forecast">Forecasts</button>
+                        <button type="button" class="showcase-tab" role="tab" aria-selected="false"
+                            data-showcase-tab="report">Strategic Report</button>
+                        <button type="button" class="showcase-tab" role="tab" aria-selected="false"
+                            data-showcase-tab="sample">Sample Preview</button>
                     </div>
 
-                    <!-- Business problems addressed -->
-                    <div class="bizmind-subblock">
-                        <span class="pixel-label">WHY IT EXISTS</span>
-                        <h3>Five Everyday Problems BIZMIND Is Built to Address</h3>
-                        <div class="problem-grid">
-                            <div class="problem-item">
-                                <span class="problem-num">PROBLEM 01</span>
-                                <h4>Too many raw records</h4>
-                                <p>Hundreds or thousands of sales lines sit in CSV exports without a clear big picture.</p>
+                    <div class="showcase-stage">
+                        <div id="showcase-media-view">
+                            <div class="showcase-img-wrap">
+                                <button type="button" class="showcase-img-btn" data-showcase-expand
+                                    data-preview-src="assets/images/bizmind/hq-workspace-light.webp"
+                                    data-preview-title="BIZMIND — Pixel Office"
+                                    data-preview-alt="BIZMIND isometric pixel-art AI Headquarters running on synthetic HarvestMart Demo data"
+                                    data-preview-caption="AI Headquarters — Live five-agent isometric Pixel Office synced to queued analysis tasks (synthetic demo data)."
+                                    aria-label="Expand BIZMIND screenshot full screen">
+                                    <img id="showcase-img" src="assets/images/bizmind/hq-workspace-light.webp"
+                                        alt="BIZMIND isometric pixel-art AI Headquarters running on synthetic HarvestMart Demo data"
+                                        width="1440" height="864" loading="lazy" decoding="async">
+                                </button>
                             </div>
-                            <div class="problem-item">
-                                <span class="problem-num">PROBLEM 02</span>
-                                <h4>Manual spreadsheet work</h4>
-                                <p>Owners spend hours filtering rows, fixing formats, and double-checking totals by hand.</p>
-                            </div>
-                            <div class="problem-item">
-                                <span class="problem-num">PROBLEM 03</span>
-                                <h4>Hard-to-spot trends</h4>
-                                <p>Gradual dips in repeat accounts, rising unit costs, or discount leakage go unnoticed.</p>
-                            </div>
-                            <div class="problem-item">
-                                <span class="problem-num">PROBLEM 04</span>
-                                <h4>Unclear performance shifts</h4>
-                                <p>Seeing revenue drop is easy; understanding which products, channels, or dates drove it is not.</p>
-                            </div>
-                            <div class="problem-item">
-                                <span class="problem-num">PROBLEM 05</span>
-                                <h4>Reports without next steps</h4>
-                                <p>Raw tables rarely highlight missing data limits or clarify which actions deserve attention first.</p>
+                            <div class="showcase-caption-bar">
+                                <p id="showcase-caption" class="showcase-caption">
+                                    AI Headquarters &mdash; Live five-agent isometric Pixel Office synced to queued analysis tasks (synthetic demo data).
+                                </p>
+                                <button type="button" class="showcase-expand-btn" data-showcase-expand
+                                    data-preview-src="assets/images/bizmind/hq-workspace-light.webp"
+                                    data-preview-title="BIZMIND — Pixel Office"
+                                    data-preview-alt="BIZMIND isometric pixel-art AI Headquarters running on synthetic HarvestMart Demo data"
+                                    data-preview-caption="AI Headquarters — Live five-agent isometric Pixel Office synced to queued analysis tasks (synthetic demo data).">
+                                    Expand Image
+                                </button>
                             </div>
                         </div>
-                    </div>
 
-                    <!-- Interactive 4-stage visual workflow -->
-                    <div class="bizmind-subblock">
-                        <span class="pixel-label pixel-label--blue">HOW BIZMIND WORKS</span>
-                        <h3>Four Clear Stages From Raw CSV to Decision Support</h3>
-                        <p class="section-lead" style="font-size: 0.96rem;">
-                            Select any stage below to see how BIZMIND validates data, computes metrics, reviews drafts,
-                            and prepares structured reports.
-                        </p>
-
-                        <div class="pipeline-wrap">
-                            <div class="pipeline-grid" role="group" aria-label="BIZMIND four-stage workflow">
-                                <button type="button" class="pipeline-stage" data-pipeline-stage="1" aria-pressed="true">
-                                    <canvas class="pipeline-pixel-canvas" data-bizmind-stage-canvas="1" width="42"
-                                        height="27" aria-hidden="true"></canvas>
-                                    <span class="pipeline-step-tag">STAGE 01</span>
-                                    <h4>Upload</h4>
-                                    <p>Upload supported sales CSV files with automatic format inspection and mapping.</p>
-                                </button>
-
-                                <button type="button" class="pipeline-stage" data-pipeline-stage="2" aria-pressed="false">
-                                    <canvas class="pipeline-pixel-canvas" data-bizmind-stage-canvas="2" width="42"
-                                        height="27" aria-hidden="true"></canvas>
-                                    <span class="pipeline-step-tag">STAGE 02</span>
-                                    <h4>Analyze</h4>
-                                    <p>Calculate exact revenue, margin, coverage, and statistical forecasts deterministically.</p>
-                                </button>
-
-                                <button type="button" class="pipeline-stage" data-pipeline-stage="3" aria-pressed="false">
-                                    <canvas class="pipeline-pixel-canvas" data-bizmind-stage-canvas="3" width="42"
-                                        height="27" aria-hidden="true"></canvas>
-                                    <span class="pipeline-step-tag">STAGE 03</span>
-                                    <h4>Review</h4>
-                                    <p>AI-assisted agents interpret verified figures and audit claims for consistency.</p>
-                                </button>
-
-                                <button type="button" class="pipeline-stage" data-pipeline-stage="4" aria-pressed="false">
-                                    <canvas class="pipeline-pixel-canvas" data-bizmind-stage-canvas="4" width="42"
-                                        height="27" aria-hidden="true"></canvas>
-                                    <span class="pipeline-step-tag">STAGE 04</span>
-                                    <h4>Understand &amp; Plan</h4>
-                                    <p>Review validated reports, forecasts where supported, and prioritized next steps.</p>
-                                </button>
-                            </div>
-
-                            <div class="pipeline-detail-bar" aria-live="polite">
-                                <div>
-                                    <strong id="pipeline-detail-title">Stage 1 — Upload Sales CSV</strong>
-                                    <p id="pipeline-detail-summary" style="margin-top: 0.25rem;"></p>
-                                </div>
-                                <span id="pipeline-detail-actor" class="mono-tag"></span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- BIZMIND's 5-Agent Pixel Office Team -->
-                    <div class="bizmind-subblock">
-                        <span class="pixel-label pixel-label--sage">THE VISUAL AI WORKFORCE</span>
-                        <h3>Five Specialized Software Agents in BIZMIND's Pixel Office</h3>
-                        <p style="font-size: 0.94rem; max-width: 72ch;">
-                            Inside BIZMIND, a queued workflow visualizes five distinct analytical stages as a small
-                            pixel-art office team. These are <strong>software workflow roles</strong>, not human
-                            employees—and every AI-assisted output is checked against verified server calculations and
-                            left for the business owner to judge.
-                        </p>
-
-                        <div class="agents-grid">
-                            <article class="agent-card">
-                                <div class="agent-header">
-                                    <canvas class="agent-avatar-canvas" data-agent-avatar="mira" width="22" height="22"
-                                        aria-hidden="true"></canvas>
-                                    <div>
-                                        <div class="agent-name">Mira</div>
-                                        <div class="agent-role-code">A01 &middot; DATA</div>
+                        <!-- Compact Precomputed Illustrative Sample Tab -->
+                        <div id="showcase-demo-view" hidden>
+                            <div class="demo-box">
+                                <div class="demo-header">
+                                    <div class="demo-tabs" role="tablist" aria-label="Synthetic sample business">
+                                        <button type="button" class="demo-tab" role="tab" aria-selected="true"
+                                            data-demo-dataset="harvestmart">HarvestMart</button>
+                                        <button type="button" class="demo-tab" role="tab" aria-selected="false"
+                                            data-demo-dataset="copperline">Copperline 5-Yr</button>
+                                        <button type="button" class="demo-tab" role="tab" aria-selected="false"
+                                            data-demo-dataset="clifton">Clifton 5-Yr</button>
                                     </div>
+                                    <span id="demo-dataset-badge" class="demo-disclaimer">Illustrative Precomputed Sample</span>
                                 </div>
-                                <div class="agent-title">Data Engineer</div>
-                                <p class="agent-desc">Validates uploaded CSV coverage, pins exact decimal metrics, and runs forecast baselines.</p>
-                                <span class="agent-mode-tag">Deterministic (0 AI calls)</span>
-                            </article>
 
-                            <article class="agent-card">
-                                <div class="agent-header">
-                                    <canvas class="agent-avatar-canvas" data-agent-avatar="jon" width="22" height="22"
-                                        aria-hidden="true"></canvas>
-                                    <div>
-                                        <div class="agent-name">Jon</div>
-                                        <div class="agent-role-code">A02 &middot; SALES</div>
+                                <div id="demo-kpis" class="demo-kpi-grid" aria-live="polite"></div>
+
+                                <div class="demo-body-grid">
+                                    <div class="demo-chart-panel">
+                                        <div id="demo-bars" class="demo-bars"></div>
+                                        <div id="demo-bar-labels" class="demo-bar-labels"></div>
                                     </div>
-                                </div>
-                                <div class="agent-title">Sales &amp; Financial Analyst</div>
-                                <p class="agent-desc">Interprets verified revenue changes, cost shifts, shipping hotspots, and forecast bounds.</p>
-                                <span class="agent-mode-tag">Evidence-Constrained AI</span>
-                            </article>
-
-                            <article class="agent-card">
-                                <div class="agent-header">
-                                    <canvas class="agent-avatar-canvas" data-agent-avatar="lina" width="22" height="22"
-                                        aria-hidden="true"></canvas>
-                                    <div>
-                                        <div class="agent-name">Lina</div>
-                                        <div class="agent-role-code">A03 &middot; GROWTH</div>
-                                    </div>
-                                </div>
-                                <div class="agent-title">Marketing &amp; Growth Analyst</div>
-                                <p class="agent-desc">Proposes testable catalog and channel ideas using aggregate, privacy-safe customer signals.</p>
-                                <span class="agent-mode-tag">Evidence-Constrained AI</span>
-                            </article>
-
-                            <article class="agent-card">
-                                <div class="agent-header">
-                                    <canvas class="agent-avatar-canvas" data-agent-avatar="amara" width="22" height="22"
-                                        aria-hidden="true"></canvas>
-                                    <div>
-                                        <div class="agent-name">Amara</div>
-                                        <div class="agent-role-code">A04 &middot; REVIEW</div>
-                                    </div>
-                                </div>
-                                <div class="agent-title">Chief Analyst &amp; Reviewer</div>
-                                <p class="agent-desc">Audits Jon and Lina's drafts, flags unsupported claims, and requests up to two revisions.</p>
-                                <span class="agent-mode-tag">Bounded Review (&le;2 rounds)</span>
-                            </article>
-
-                            <article class="agent-card">
-                                <div class="agent-header">
-                                    <canvas class="agent-avatar-canvas" data-agent-avatar="dev" width="22" height="22"
-                                        aria-hidden="true"></canvas>
-                                    <div>
-                                        <div class="agent-name">Dev</div>
-                                        <div class="agent-role-code">A05 &middot; STRATEGY</div>
-                                    </div>
-                                </div>
-                                <div class="agent-title">Executive Strategist</div>
-                                <p class="agent-desc">Turns approved findings into a 21-check validated summary, roadmap, and decision rules.</p>
-                                <span class="agent-mode-tag">21-Check Validated</span>
-                            </article>
-                        </div>
-                    </div>
-
-                    <!-- Interactive Illustrative Demonstration -->
-                    <div class="bizmind-subblock">
-                        <span class="pixel-label pixel-label--amber">INTERACTIVE SAMPLE PREVIEW</span>
-                        <h3>Try an Illustrative BIZMIND Summary Explorer</h3>
-                        <p style="font-size: 0.94rem; margin-bottom: 1.15rem;">
-                            Select one of three precomputed synthetic business fixtures below to see how BIZMIND turns
-                            sales records into clear summaries, trend views, insights, and cautious next steps—without
-                            uploading any private files.
-                        </p>
-
-                        <div class="demo-box">
-                            <div class="demo-header">
-                                <div class="demo-tabs" role="tablist" aria-label="Synthetic business sample datasets">
-                                    <button type="button" class="demo-tab" role="tab" aria-selected="true"
-                                        data-demo-dataset="harvestmart">HarvestMart Retail</button>
-                                    <button type="button" class="demo-tab" role="tab" aria-selected="false"
-                                        data-demo-dataset="copperline">Copperline Coffee (5-Yr)</button>
-                                    <button type="button" class="demo-tab" role="tab" aria-selected="false"
-                                        data-demo-dataset="clifton">Clifton Wholesale (5-Yr)</button>
-                                </div>
-                                <span id="demo-dataset-badge" class="demo-disclaimer">
-                                    Illustrative Precomputed Sample
-                                </span>
-                            </div>
-
-                            <div id="demo-kpis" class="demo-kpi-grid" aria-live="polite"></div>
-
-                            <div class="demo-body-grid">
-                                <div class="demo-chart-panel">
-                                    <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.4rem;">
-                                        <strong style="font-size:0.9rem;">Revenue Trend Preview</strong>
-                                        <span style="font-size:0.75rem; color:var(--text-muted);">*Striped bar = projection / partial period</span>
-                                    </div>
-                                    <div id="demo-bars" class="demo-bars"></div>
-                                    <div id="demo-bar-labels" class="demo-bar-labels"></div>
-                                </div>
-
-                                <div class="demo-insights-panel" aria-live="polite">
-                                    <div class="demo-insight-block">
-                                        <div class="demo-insight-title">EXAMPLE BUSINESS INSIGHT</div>
-                                        <p id="demo-insight"></p>
-                                    </div>
-                                    <div class="demo-insight-block">
-                                        <div class="demo-insight-title">EXAMPLE RECOMMENDED NEXT STEP</div>
+                                    <div class="demo-insights-panel" aria-live="polite">
+                                        <div class="demo-insight-title">SAMPLE INSIGHT</div>
+                                        <p id="demo-insight" style="margin-bottom: 0.65rem;"></p>
+                                        <div class="demo-insight-title">NEXT STEP FOR REVIEW</div>
                                         <p id="demo-action"></p>
                                     </div>
-                                    <div class="demo-check-badge">
-                                        <span aria-hidden="true">&#10003;</span>
-                                        <span id="demo-check"></span>
-                                    </div>
                                 </div>
                             </div>
                         </div>
+                    </div>
+                </div>
 
-                        <div style="margin-top: 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem;">
-                            <p style="font-size: 0.88rem;">
-                                Want to inspect the verified test suite counts, real screenshots, limitations, and
-                                financial reconciliation details?
-                            </p>
-                            <a href="bizmind.html" class="btn btn-primary btn-sm">Open Full BIZMIND Case Study &rarr;</a>
+                <!-- Compact 4-Step Visual Flow -->
+                <div class="workflow-strip" aria-label="How BIZMIND works in four steps" data-reveal-stagger>
+                    <div class="workflow-pill" data-reveal>
+                        <span class="workflow-step-num">01</span>
+                        <div><strong>Upload</strong><span>Sales CSV file</span></div>
+                    </div>
+                    <div class="workflow-pill" data-reveal>
+                        <span class="workflow-step-num">02</span>
+                        <div><strong>Analyze</strong><span>Exact ledger math</span></div>
+                    </div>
+                    <div class="workflow-pill" data-reveal>
+                        <span class="workflow-step-num">03</span>
+                        <div><strong>Review</strong><span>5-agent verification</span></div>
+                    </div>
+                    <div class="workflow-pill" data-reveal>
+                        <span class="workflow-step-num">04</span>
+                        <div><strong>Plan</strong><span>Actionable report</span></div>
+                    </div>
+                </div>
+
+                <!-- 4 Concise Benefit Highlights -->
+                <div class="benefits-row" data-reveal-stagger>
+                    <div class="benefit-item" data-reveal>
+                        <span class="benefit-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19h16M7 15v-4m5 4V7m5 8v-6" />
+                            </svg>
+                        </span>
+                        <div>
+                            <h3>Understand Sales</h3>
+                            <p>Clean revenue and margin summaries from raw POS or store exports.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item" data-reveal>
+                        <span class="benefit-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                                <polyline points="16 7 22 7 22 13"></polyline>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3>Spot Important Changes</h3>
+                            <p>Surface product dips, cost shifts, and key account drops early.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item" data-reveal>
+                        <span class="benefit-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <path d="M12 7v5l3 2" />
+                            </svg>
+                        </span>
+                        <div>
+                            <h3>Explore Forecasts</h3>
+                            <p>Rolling-origin projections with visible historical accuracy checks.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item" data-reveal>
+                        <span class="benefit-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3>Review Actionable Reports</h3>
+                            <p>Structured, 21-check validated summaries ready for owner review.</p>
                         </div>
                     </div>
                 </div>
@@ -490,538 +505,288 @@
         </section>
 
         <!-- =================================================================
-             WHAT I CAN HELP YOU BUILD
+             WHAT CAN I HELP YOU BUILD? (OPEN VISUAL RHYTHM)
              ================================================================= -->
-        <section id="capabilities" class="section section-alt">
+        <section id="capabilities" class="section">
             <div class="container">
-                <div class="section-header">
-                    <span class="pixel-label">PRACTICAL OUTCOMES</span>
-                    <h2>Have a problem that could use a digital solution?</h2>
-                    <p class="section-lead">
-                        You do not need to speak in programming frameworks to start a conversation. Here are the
-                        practical areas where I enjoy helping turn messy tasks into clear digital tools.
-                    </p>
+                <div class="section-head" data-reveal>
+                    <span class="eyebrow eyebrow--wood">CAPABILITIES</span>
+                    <h2>What Can I Help You Build?</h2>
                 </div>
 
-                <div class="capabilities-grid">
-                    <article class="office-card office-card--interactive capability-card">
-                        <div class="capability-icon" aria-hidden="true">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="square">
-                                <rect x="3" y="3" width="18" height="18" rx="1"></rect>
+                <div class="solutions-grid" data-reveal-stagger>
+                    <article class="solution-card" data-reveal>
+                        <span class="solution-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
                                 <path d="M7 16v-4m5 4V8m5 8v-6"></path>
                             </svg>
-                        </div>
+                        </span>
                         <h3>Business Dashboards</h3>
-                        <p>Make important information easier to understand — organizing records into clear summaries,
-                            charts, and reviewable reports.</p>
+                        <p>Make important business numbers easier to read and act on.</p>
                     </article>
 
-                    <article class="office-card office-card--interactive capability-card">
-                        <div class="capability-icon" aria-hidden="true">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="square">
-                                <rect x="2" y="4" width="20" height="16" rx="1"></rect>
+                    <article class="solution-card" data-reveal>
+                        <span class="solution-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                                 <line x1="2" y1="9" x2="22" y2="9"></line>
-                                <path d="M7 14h4m-4 3h8"></path>
                             </svg>
-                        </div>
+                        </span>
                         <h3>Web Applications</h3>
-                        <p>Build practical tools for everyday tasks — from searchable institutional libraries and order
-                            portals to client progress trackers.</p>
+                        <p>Practical web tools tailored for everyday operations.</p>
                     </article>
 
-                    <article class="office-card office-card--interactive capability-card">
-                        <div class="capability-icon" aria-hidden="true">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="square">
-                                <rect x="3" y="4" width="6" height="5"></rect>
-                                <rect x="15" y="4" width="6" height="5"></rect>
-                                <rect x="9" y="15" width="6" height="5"></rect>
-                                <path d="M9 6h6M12 9v6"></path>
+                    <article class="solution-card" data-reveal>
+                        <span class="solution-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="6" height="5" rx="1"></rect>
+                                <rect x="15" y="4" width="6" height="5" rx="1"></rect>
+                                <rect x="9" y="15" width="6" height="5" rx="1"></rect>
+                                <path d="M9 6.5h6M12 9v6"></path>
                             </svg>
-                        </div>
-                        <h3>Workflow Improvement</h3>
-                        <p>Find repetitive manual steps and explore ways to simplify them with cleaner forms,
-                            validation checks, and structured record keeping.</p>
+                        </span>
+                        <h3>Workflow Tools</h3>
+                        <p>Spot repetitive steps and simplify manual tasks.</p>
                     </article>
 
-                    <article class="office-card office-card--interactive capability-card">
-                        <div class="capability-icon" aria-hidden="true">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="square">
-                                <path d="M12 3l2.2 4.8L19 10l-4.8 2.2L12 17l-2.2-4.8L5 10l4.8-2.2L12 3z"></path>
-                                <path d="M18 16l1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2z"></path>
+                    <article class="solution-card" data-reveal>
+                        <span class="solution-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 3l2 4.5L18.5 9.5 14 11.5 12 16l-2-4.5L5.5 9.5 10 7.5 12 3z"></path>
                             </svg>
-                        </div>
-                        <h3>AI-Assisted Solutions</h3>
-                        <p>Explore how AI can support useful business workflows—while keeping human review, clear data
-                            boundaries, and verifiable math in control.</p>
+                        </span>
+                        <h3>AI-Assisted Systems</h3>
+                        <p>Use AI responsibly alongside verifiable logic and human review.</p>
                     </article>
-                </div>
-
-                <div class="capability-note">
-                    <p>
-                        <strong>Honest scope:</strong> These are my areas of active focus and project experience as an
-                        IT student and aspiring developer—not guaranteed agency outcomes or autonomous business
-                        promises.
-                    </p>
-                    <a href="#contact" class="btn btn-primary btn-sm">Tell Me About Your Idea</a>
                 </div>
             </div>
         </section>
 
         <!-- =================================================================
-             PROJECT LIBRARY — ALL MY WORK + CONTRIBUTIONS
+             PROJECT GALLERY — CURATED FEATURED FIRST + EXPANDABLE LIBRARY
              ================================================================= -->
-        <section id="projects" class="section">
+        <section id="projects" class="section section-alt">
             <div class="container">
-                <div class="section-header">
-                    <span class="pixel-label pixel-label--blue">PROJECT BOOKSHELF</span>
-                    <h2>Projects I Built &amp; Contributed To</h2>
-                    <p class="section-lead">
-                        Every project below is real and clearly labeled by my actual role, current status, and what
-                        practical problem it aims to solve. Open technical details on any card if you are a developer
-                        or recruiter.
+                <div class="section-head--row" data-reveal>
+                    <div>
+                        <span class="eyebrow">SELECTED WORKS</span>
+                        <h2>Projects I Built</h2>
+                        <p class="lead">Curated highlights first &mdash; click any project for full details, stack, and links.</p>
+                    </div>
+                    <p id="project-filter-count" style="font-size: 0.88rem; color: var(--text-muted);" aria-live="polite">
+                        Showing 3 featured of 7 projects
                     </p>
                 </div>
 
-                <div class="filter-bar" role="group" aria-label="Filter projects by category">
-                    <button type="button" class="filter-btn" data-project-filter="all" aria-pressed="true">All Projects</button>
-                    <button type="button" class="filter-btn" data-project-filter="featured" aria-pressed="false">Featured</button>
-                    <button type="button" class="filter-btn" data-project-filter="business" aria-pressed="false">Business Solutions</button>
-                    <button type="button" class="filter-btn" data-project-filter="web-apps" aria-pressed="false">Web Applications</button>
+                <div class="filter-bar" role="group" aria-label="Filter built projects" data-reveal>
+                    <button type="button" class="filter-btn" data-project-filter="featured" aria-pressed="true">Featured (3)</button>
+                    <button type="button" class="filter-btn" data-project-filter="all" aria-pressed="false">All (7)</button>
+                    <button type="button" class="filter-btn" data-project-filter="business" aria-pressed="false">Business</button>
+                    <button type="button" class="filter-btn" data-project-filter="web-apps" aria-pressed="false">Web Apps</button>
                     <button type="button" class="filter-btn" data-project-filter="ai-data" aria-pressed="false">AI &amp; Data</button>
-                    <button type="button" class="filter-btn" data-project-filter="learning" aria-pressed="false">Experiments &amp; Learning</button>
-                    <button type="button" class="filter-btn" data-project-filter="contributions" aria-pressed="false">Contributions</button>
+                    <button type="button" class="filter-btn" data-project-filter="learning" aria-pressed="false">Learning</button>
                 </div>
 
-                <p id="project-filter-count" style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1.5rem;"
-                    aria-live="polite">
-                    Showing all 9 projects.
-                </p>
-
-                <!-- PROJECTS BUILT BY IVAN -->
-                <div class="project-grid" aria-label="Projects built by Ivan Lee Dorillo">
-                    <!-- 1. BIZMIND -->
-                    <article class="office-card office-card--interactive project-card"
-                        data-project-categories="featured,business,ai-data" data-project-origin="built">
-                        <span class="project-pixel-corner" aria-hidden="true"></span>
+                <div class="project-grid" data-reveal-stagger>
+                    <article class="project-card" data-project-categories="featured,business,ai-data" data-reveal>
                         <div class="project-thumb">
-                            <img src="assets/images/bizmind/office-preview.webp"
-                                alt="BIZMIND isometric pixel-art AI Headquarters overview" width="1280" height="720"
-                                loading="lazy" decoding="async">
-                            <div class="project-badge-row">
-                                <span class="status-badge status-badge--flagship">FLAGSHIP</span>
-                                <span class="status-badge">LOCALLY VERIFIED V1.6.4</span>
-                            </div>
+                            <button type="button" class="project-thumb-btn" data-project-key="bizmind"
+                                aria-label="Open BIZMIND project details">
+                                <img src="assets/images/bizmind/office-preview.webp"
+                                    alt="BIZMIND isometric pixel-art AI Headquarters" width="1280" height="720"
+                                    loading="lazy" decoding="async">
+                            </button>
+                            <span class="project-tag project-tag--flagship">FLAGSHIP</span>
                         </div>
                         <div class="project-body">
                             <h3>BIZMIND</h3>
-                            <p class="project-problem">Problem: Turning raw sales CSV exports into reliable reports and plans takes hours of manual spreadsheet work.</p>
-                            <p class="project-summary">
-                                Business intelligence and decision-support application combining exact sales analytics,
-                                rolling-origin forecasts, five evidence-constrained workflow agents, and an interactive
-                                Pixel Office.
-                            </p>
-                            <div class="project-meta">
-                                <span><strong>Role:</strong> Creator &amp; Maintainer</span>
-                                <span><strong>Type:</strong> Self-Hosted Web App</span>
-                            </div>
-                            <details class="project-details-toggle">
-                                <summary>Technical details &amp; verification</summary>
-                                <div class="project-details-content">
-                                    <div class="tech-pills">
-                                        <span class="mono-tag">Laravel 13</span>
-                                        <span class="mono-tag">React 19</span>
-                                        <span class="mono-tag">TypeScript</span>
-                                        <span class="mono-tag">Phaser 3</span>
-                                        <span class="mono-tag">MariaDB / SQLite</span>
-                                        <span class="mono-tag">brick/math</span>
-                                    </div>
-                                    <p>Verified in repository docs with 231 SQLite tests, 12 MariaDB tests, 50 Vitest tests, 29 office simulation tests, and 21 automated report checks.</p>
-                                </div>
-                            </details>
-                            <div class="project-actions">
-                                <a href="bizmind.html" class="btn btn-primary btn-sm">Case Study</a>
-                                <a href="https://github.com/ivanleedorillo-ops/BIZMIND" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
-                                <a href="https://ivanleedorillo-ops.github.io/BIZMIND/" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-ghost btn-sm">Showcase &nearr;</a>
+                            <p>Turns raw sales CSVs into verified financial analytics, forecasts, and strategic reports.</p>
+                            <div class="project-card-footer">
+                                <button type="button" class="project-trigger" data-project-key="bizmind">View Project &rarr;</button>
+                                <a href="bizmind.html" class="project-ext-link">Case Study</a>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 2. ResearchVault -->
-                    <article class="office-card office-card--interactive project-card"
-                        data-project-categories="featured,web-apps" data-project-origin="built">
-                        <span class="project-pixel-corner" aria-hidden="true"></span>
+                    <article class="project-card" data-project-categories="featured,ai-data,web-apps" data-reveal>
                         <div class="project-thumb">
-                            <img src="assets/images/projects/research-vault.webp"
-                                alt="ResearchVault institutional research repository homepage preview" width="1897"
-                                height="907" loading="lazy" decoding="async">
-                            <div class="project-badge-row">
-                                <span class="status-badge">IN DEVELOPMENT</span>
-                                <span class="status-badge">CAPSTONE</span>
-                            </div>
-                        </div>
-                        <div class="project-body">
-                            <h3>ResearchVault</h3>
-                            <p class="project-problem">Problem: School research papers often get scattered across folders, making student discovery and librarian control difficult.</p>
-                            <p class="project-summary">
-                                A librarian-managed institutional research repository designed so schools can safely
-                                catalog approved student studies while students and faculty search and browse them easily.
-                            </p>
-                            <div class="project-meta">
-                                <span><strong>Role:</strong> Developer (Academic Capstone)</span>
-                                <span><strong>Status:</strong> Milestone 1 Complete</span>
-                            </div>
-                            <details class="project-details-toggle">
-                                <summary>Technical details &amp; milestones</summary>
-                                <div class="project-details-content">
-                                    <div class="tech-pills">
-                                        <span class="mono-tag">Laravel</span>
-                                        <span class="mono-tag">PHP</span>
-                                        <span class="mono-tag">MySQL</span>
-                                        <span class="mono-tag">Blade</span>
-                                    </div>
-                                    <p>Designed to be reusable across schools (e.g., AGSNHS ResearchVault). Milestone 1 foundation complete; auth, CRUD, PDF storage, and audit logs planned next.</p>
-                                </div>
-                            </details>
-                            <div class="project-actions">
-                                <a href="https://github.com/ivanleedorillo-ops/ResearchVault" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-secondary btn-sm">View on GitHub</a>
-                                <button type="button" class="btn btn-ghost btn-sm"
-                                    data-preview-src="assets/images/projects/research-vault.webp"
-                                    data-preview-title="ResearchVault — Public Repository Preview"
-                                    data-preview-alt="ResearchVault institutional research repository homepage"
-                                    data-preview-caption="Librarian-managed school research repository currently under active capstone development.">Preview</button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 3. HorizonDownload -->
-                    <article class="office-card office-card--interactive project-card"
-                        data-project-categories="featured,web-apps" data-project-origin="built">
-                        <span class="project-pixel-corner" aria-hidden="true"></span>
-                        <div class="project-thumb">
-                            <img src="assets/images/projects/horizon-download.webp"
-                                alt="HorizonDownload web interface preview" width="1899" height="910" loading="lazy"
-                                decoding="async">
-                            <div class="project-badge-row">
-                                <span class="status-badge">TESTED LOCAL APP</span>
-                            </div>
-                        </div>
-                        <div class="project-body">
-                            <h3>HorizonDownload</h3>
-                            <p class="project-problem">Problem: Saving clean high-resolution public videos or audio often requires merging separate streams safely.</p>
-                            <p class="project-summary">
-                                A queue-powered media preparation tool for authorized public YouTube, TikTok, and
-                                Facebook links that validates URLs, merges adaptive streams, and issues short-lived
-                                download tickets.
-                            </p>
-                            <div class="project-meta">
-                                <span><strong>Role:</strong> Creator &amp; Developer</span>
-                                <span><strong>Tests:</strong> 222 PHPUnit &middot; 90 Browser</span>
-                            </div>
-                            <details class="project-details-toggle">
-                                <summary>Technical details &amp; architecture</summary>
-                                <div class="project-details-content">
-                                    <div class="tech-pills">
-                                        <span class="mono-tag">Laravel 12</span>
-                                        <span class="mono-tag">PHP 8.2+</span>
-                                        <span class="mono-tag">Alpine.js</span>
-                                        <span class="mono-tag">FFmpeg</span>
-                                        <span class="mono-tag">yt-dlp</span>
-                                        <span class="mono-tag">Playwright</span>
-                                    </div>
-                                    <p>Includes redirect-aware SSRF protection, supervised media queues, atomic leases, and a static GitHub Pages showcase (backend runs locally).</p>
-                                </div>
-                            </details>
-                            <div class="project-actions">
-                                <a href="https://github.com/ivanleedorillo-ops/HorizonDownload" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-secondary btn-sm">View on GitHub</a>
-                                <a href="https://ivanleedorillo-ops.github.io/HorizonDownload/" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-ghost btn-sm">Static Showcase &nearr;</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 4. HorizonBias -->
-                    <article class="office-card office-card--interactive project-card"
-                        data-project-categories="ai-data,web-apps" data-project-origin="built">
-                        <span class="project-pixel-corner" aria-hidden="true"></span>
-                        <div class="project-thumb">
-                            <img src="assets/images/projects/horizon-bias.webp"
-                                alt="HorizonBias multi-timeframe technical bias dashboard for spot gold (XAU/USD)"
-                                width="1440" height="689" loading="lazy" decoding="async">
-                            <div class="project-badge-row">
-                                <span class="status-badge">DECISION SUPPORT</span>
-                            </div>
+                            <button type="button" class="project-thumb-btn" data-project-key="horizonbias"
+                                aria-label="Open HorizonBias project details">
+                                <img src="assets/images/projects/horizon-bias.webp"
+                                    alt="HorizonBias spot gold multi-timeframe technical bias dashboard" width="1440" height="689"
+                                    loading="lazy" decoding="async">
+                            </button>
+                            <span class="project-tag">AI &amp; DATA</span>
                         </div>
                         <div class="project-body">
                             <h3>HorizonBias</h3>
-                            <p class="project-problem">Problem: Checking market structure across seven timeframes manually is slow and vulnerable to subjective guesswork.</p>
-                            <p class="project-summary">
-                                An analytical dashboard for XAU/USD that computes transparent technical scores from
-                                completed candles and displays AI macro context separately—without issuing trade
-                                signals or financial advice.
-                            </p>
-                            <div class="project-meta">
-                                <span><strong>Role:</strong> Creator &amp; Developer</span>
-                                <span><strong>Status:</strong> Local App + Demo Mode</span>
-                            </div>
-                            <details class="project-details-toggle">
-                                <summary>Technical details &amp; safeguards</summary>
-                                <div class="project-details-content">
-                                    <div class="tech-pills">
-                                        <span class="mono-tag">Laravel 12</span>
-                                        <span class="mono-tag">PHP</span>
-                                        <span class="mono-tag">MySQL</span>
-                                        <span class="mono-tag">Gemini / Groq</span>
-                                    </div>
-                                    <p>Calculates EMA, RSI, ATR, ADX, MACD, and pivots deterministically across 7 horizons; Laravel—not either AI model—computes agreement and confidence.</p>
-                                </div>
-                            </details>
-                            <div class="project-actions">
+                            <p>AI-assisted XAU/USD market analysis dashboard pairing transparent 7-horizon technical scores with separate macro context.</p>
+                            <div class="project-card-footer">
+                                <button type="button" class="project-trigger" data-project-key="horizonbias">View Project &rarr;</button>
                                 <a href="https://github.com/ivanleedorillo-ops/HorizonBias" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-secondary btn-sm">View on GitHub</a>
-                                <button type="button" class="btn btn-ghost btn-sm"
-                                    data-preview-src="assets/images/projects/horizon-bias.webp"
-                                    data-preview-title="HorizonBias — XAU/USD Decision-Support Dashboard"
-                                    data-preview-alt="HorizonBias multi-timeframe spot gold bias interface"
-                                    data-preview-caption="Objective multi-timeframe technical scoring paired with isolated AI macro commentary — never trade triggers or execution.">Preview</button>
+                                    rel="noopener noreferrer" class="project-ext-link">GitHub &nearr;</a>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 5. SecretWall -->
-                    <article class="office-card office-card--interactive project-card"
-                        data-project-categories="web-apps,learning" data-project-origin="built">
-                        <span class="project-pixel-corner" aria-hidden="true"></span>
+                    <article class="project-card" data-project-categories="featured,web-apps" data-reveal>
                         <div class="project-thumb">
-                            <img src="assets/images/projects/secret-wall.webp"
-                                alt="SecretWall anonymous message sharing web app preview" width="1919" height="613"
-                                loading="lazy" decoding="async">
-                            <div class="project-badge-row">
-                                <span class="status-badge">PERSONAL WEB APP</span>
+                            <button type="button" class="project-thumb-btn" data-project-key="horizondownload"
+                                aria-label="Open HorizonDownload project details">
+                                <img src="assets/images/projects/horizon-download.webp"
+                                    alt="HorizonDownload media preparation app preview" width="1899" height="910"
+                                    loading="lazy" decoding="async">
+                            </button>
+                            <span class="project-tag">LARAVEL APP</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>HorizonDownload</h3>
+                            <p>Queue-powered media tool preparing and merging authorized public video or audio streams.</p>
+                            <div class="project-card-footer">
+                                <button type="button" class="project-trigger" data-project-key="horizondownload">View Project &rarr;</button>
+                                <a href="https://github.com/ivanleedorillo-ops/HorizonDownload" target="_blank"
+                                    rel="noopener noreferrer" class="project-ext-link">GitHub &nearr;</a>
                             </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-project-categories="web-apps" hidden>
+                        <div class="project-thumb">
+                            <button type="button" class="project-thumb-btn" data-project-key="researchvault"
+                                aria-label="Open ResearchVault project details">
+                                <img src="assets/images/projects/research-vault.webp"
+                                    alt="ResearchVault institutional research repository preview" width="1897" height="907"
+                                    loading="lazy" decoding="async">
+                            </button>
+                            <span class="project-tag">CAPSTONE</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>ResearchVault</h3>
+                            <p>Librarian-managed school repository helping students browse and search approved studies.</p>
+                            <div class="project-card-footer">
+                                <button type="button" class="project-trigger" data-project-key="researchvault">View Project &rarr;</button>
+                                <a href="https://github.com/ivanleedorillo-ops/ResearchVault" target="_blank"
+                                    rel="noopener noreferrer" class="project-ext-link">GitHub &nearr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-project-categories="web-apps,learning" hidden>
+                        <div class="project-thumb">
+                            <button type="button" class="project-thumb-btn" data-project-key="secretwall"
+                                aria-label="Open SecretWall project details">
+                                <img src="assets/images/projects/secret-wall.webp"
+                                    alt="SecretWall anonymous message sharing web app" width="1919" height="613"
+                                    loading="lazy" decoding="async">
+                            </button>
+                            <span class="project-tag">WEB APP</span>
                         </div>
                         <div class="project-body">
                             <h3>SecretWall</h3>
-                            <p class="project-problem">Problem: People wanted a lightweight, friction-free board to share thoughts and messages anonymously.</p>
-                            <p class="project-summary">
-                                A community posting platform where visitors can submit, browse, and categorize short
-                                messages and confessions through a clean, dark-themed interface.
-                            </p>
-                            <div class="project-meta">
-                                <span><strong>Role:</strong> Solo Developer</span>
-                                <span><strong>Hosting:</strong> Free-tier web host</span>
-                            </div>
-                            <details class="project-details-toggle">
-                                <summary>Project notes</summary>
-                                <div class="project-details-content">
-                                    <div class="tech-pills">
-                                        <span class="mono-tag">PHP</span>
-                                        <span class="mono-tag">HTML / CSS</span>
-                                        <span class="mono-tag">MySQL</span>
-                                    </div>
-                                    <p>Hosted on a free-tier domain (`secretwall.xo.je`), which may occasionally sleep or respond slowly; use Preview to inspect the interface anytime.</p>
-                                </div>
-                            </details>
-                            <div class="project-actions">
+                            <p>Lightweight community board where visitors share and browse anonymous thoughts.</p>
+                            <div class="project-card-footer">
+                                <button type="button" class="project-trigger" data-project-key="secretwall">View Project &rarr;</button>
                                 <a href="https://secretwall.xo.je/" target="_blank" rel="noopener noreferrer"
-                                    class="btn btn-secondary btn-sm">Visit Site &nearr;</a>
-                                <button type="button" class="btn btn-ghost btn-sm"
-                                    data-preview-src="assets/images/projects/secret-wall.webp"
-                                    data-preview-title="SecretWall — Interface Preview"
-                                    data-preview-alt="SecretWall anonymous sharing board preview"
-                                    data-preview-caption="Personal web application for browsing and posting anonymous messages.">Preview</button>
+                                    class="project-ext-link">Site &nearr;</a>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 6. Craigslist Redesign -->
-                    <article class="office-card office-card--interactive project-card"
-                        data-project-categories="learning" data-project-origin="built">
-                        <span class="project-pixel-corner" aria-hidden="true"></span>
+                    <article class="project-card" data-project-categories="learning" hidden>
                         <div class="project-thumb">
-                            <img src="assets/images/projects/craigslist-redesign.webp"
-                                alt="Craigslist UI/UX redesign concept homepage preview" width="1795" height="706"
-                                loading="lazy" decoding="async">
-                            <div class="project-badge-row">
-                                <span class="status-badge">UI/UX STUDY</span>
-                            </div>
+                            <button type="button" class="project-thumb-btn" data-project-key="craigslist"
+                                aria-label="Open Craigslist Redesign project details">
+                                <img src="assets/images/projects/craigslist-redesign.webp"
+                                    alt="Craigslist UI/UX redesign concept homepage" width="1795" height="706"
+                                    loading="lazy" decoding="async">
+                            </button>
+                            <span class="project-tag">UI/UX STUDY</span>
                         </div>
                         <div class="project-body">
                             <h3>Craigslist Redesign</h3>
-                            <p class="project-problem">Problem: Classic classifieds layouts can overwhelm first-time visitors with dense links and minimal visual hierarchy.</p>
-                            <p class="project-summary">
-                                A self-initiated interface redesign exercise reimagining Craigslist around a clear
-                                search bar, prominent location selector, and cleaner navigation for everyday browsing.
-                            </p>
-                            <div class="project-meta">
-                                <span><strong>Role:</strong> UI/UX Designer &amp; Front-End</span>
-                                <span><strong>Type:</strong> Design Practice Study</span>
-                            </div>
-                            <details class="project-details-toggle">
-                                <summary>Design focus &amp; notes</summary>
-                                <div class="project-details-content">
-                                    <div class="tech-pills">
-                                        <span class="mono-tag">UI/UX Redesign</span>
-                                        <span class="mono-tag">HTML5</span>
-                                        <span class="mono-tag">CSS3</span>
-                                    </div>
-                                    <p>Focused on visual clarity, search prominence, and readable call-to-action buttons. Previous external free-host URL expired, so full visual inspection is available directly via Preview.</p>
-                                </div>
-                            </details>
-                            <div class="project-actions">
-                                <button type="button" class="btn btn-secondary btn-sm"
-                                    data-preview-src="assets/images/projects/craigslist-redesign.webp"
-                                    data-preview-title="Craigslist Redesign — UI/UX Study"
-                                    data-preview-alt="Craigslist Redesign concept showing prominent search bar and clean header"
-                                    data-preview-caption="Front-end UI/UX redesign exercise simplifying search, location selection, and primary posting actions.">Inspect Redesign</button>
+                            <p>Interface study reimagining classifieds around cleaner search and location navigation.</p>
+                            <div class="project-card-footer">
+                                <button type="button" class="project-trigger" data-project-key="craigslist">View Project &rarr;</button>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 7. PHP Learning Journey -->
-                    <article class="office-card office-card--interactive project-card"
-                        data-project-categories="learning" data-project-origin="built">
-                        <span class="project-pixel-corner" aria-hidden="true"></span>
+                    <article class="project-card" data-project-categories="learning" hidden>
                         <div class="project-thumb">
-                            <img src="assets/images/projects/php-learning-journey.webp"
-                                alt="PHP Learning Journey landing page preview" width="1897" height="898" loading="lazy"
-                                decoding="async">
-                            <div class="project-badge-row">
-                                <span class="status-badge">LEARNING LOG</span>
-                            </div>
+                            <button type="button" class="project-thumb-btn" data-project-key="phplearning"
+                                aria-label="Open PHP Learning Journey project details">
+                                <img src="assets/images/projects/php-learning-journey.webp"
+                                    alt="PHP Learning Journey repository preview" width="1897" height="898"
+                                    loading="lazy" decoding="async">
+                            </button>
+                            <span class="project-tag">LEARNING</span>
                         </div>
                         <div class="project-body">
                             <h3>PHP Learning Journey</h3>
-                            <p class="project-problem">Problem: Building solid backend fundamentals takes consistent, documented hands-on practice rather than copying snippets blindly.</p>
-                            <p class="project-summary">
-                                An open, structured repository documenting my step-by-step exercises in core PHP,
-                                validation, sessions, and MySQL—building foundational understanding in public.
-                            </p>
-                            <div class="project-meta">
-                                <span><strong>Role:</strong> Learner &amp; Author</span>
-                                <span><strong>Type:</strong> Educational Repository</span>
-                            </div>
-                            <details class="project-details-toggle">
-                                <summary>Curriculum roadmap &amp; tools</summary>
-                                <div class="project-details-content">
-                                    <div class="tech-pills">
-                                        <span class="mono-tag">PHP</span>
-                                        <span class="mono-tag">MySQL</span>
-                                        <span class="mono-tag">XAMPP</span>
-                                        <span class="mono-tag">Git</span>
-                                    </div>
-                                    <p>Covers a 27-topic roadmap from variables, arrays, and form sanitization to password hashing and MySQL database queries.</p>
-                                </div>
-                            </details>
-                            <div class="project-actions">
+                            <p>Structured public repository documenting hands-on PHP and MySQL fundamentals.</p>
+                            <div class="project-card-footer">
+                                <button type="button" class="project-trigger" data-project-key="phplearning">View Project &rarr;</button>
                                 <a href="https://github.com/ivanleedorillo-ops/PHP-Learning-Journey" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-secondary btn-sm">View on GitHub</a>
+                                    rel="noopener noreferrer" class="project-ext-link">GitHub &nearr;</a>
                             </div>
                         </div>
                     </article>
                 </div>
 
-                <!-- PROJECTS IVAN CONTRIBUTED TO (Clearly Distinguished) -->
-                <div id="contributions" class="contributions-wrap">
-                    <div class="section-header" style="margin-bottom: 1.5rem;">
-                        <span class="pixel-label">TEAM COLLABORATION</span>
-                        <h3>Projects I Contributed To</h3>
-                        <p class="section-lead" style="font-size: 0.98rem;">
-                            Collaborative projects built alongside teammates. I clearly state my exact contributions
-                            and never take sole credit for shared work.
-                        </p>
-                    </div>
+                <div class="projects-expand-row">
+                    <button id="projects-toggle-all" type="button" class="btn btn-secondary" aria-expanded="false">
+                        Show All Projects (7)
+                    </button>
+                </div>
 
-                    <div class="contributions-grid">
-                        <!-- Corner Cravings -->
-                        <article class="office-card office-card--interactive project-card"
-                            data-project-categories="contributions,web-apps,business" data-project-origin="contribution">
-                            <span class="project-pixel-corner" aria-hidden="true"></span>
+                <!-- Separate Contributed Projects Visual Gallery -->
+                <div id="contributions" class="contrib-wrap" data-reveal>
+                    <span class="eyebrow eyebrow--wood">TEAM COLLABORATION</span>
+                    <h3 style="font-size: 1.35rem; margin-bottom: 0.25rem;">Projects I Contributed To</h3>
+                    <p style="font-size: 0.95rem;">Collaborative work built with teammates, showing my specific role.</p>
+
+                    <div class="contrib-grid" data-reveal-stagger>
+                        <article class="project-card" data-reveal>
                             <div class="project-thumb">
-                                <img src="assets/images/projects/corner-cravings.webp"
-                                    alt="Corner Cravings responsive restaurant website homepage" width="1897"
-                                    height="912" loading="lazy" decoding="async">
-                                <div class="project-badge-row">
-                                    <span class="status-badge status-badge--contrib">CONTRIBUTOR</span>
-                                    <span class="status-badge">5 MERGED PRS</span>
-                                </div>
+                                <button type="button" class="project-thumb-btn" data-project-key="cornercravings"
+                                    aria-label="Open Corner Cravings contribution details">
+                                    <img src="assets/images/projects/corner-cravings.webp"
+                                        alt="Corner Cravings responsive restaurant website" width="1897" height="912"
+                                        loading="lazy" decoding="async">
+                                </button>
+                                <span class="project-tag">CONTRIBUTOR &middot; 5 PRS</span>
                             </div>
                             <div class="project-body">
                                 <h3>Corner Cravings</h3>
-                                <p class="project-problem">Problem: A neighborhood food business needed a mobile-friendly website where customers can browse menus and place or track orders clearly.</p>
-                                <p class="project-summary">
-                                    A collaborative food-ordering and store showcase website (repository maintained by
-                                    Rheywin Darantan). I contributed responsive layouts aligned to the Figma design,
-                                    customer ordering flows, order tracking, and inventory connections.
-                                </p>
-                                <div class="project-meta">
-                                    <span><strong>My Role:</strong> Contributor (Responsive UI &amp; Ordering Flows)</span>
-                                    <span><strong>Owner:</strong> Team Repo</span>
-                                </div>
-                                <details class="project-details-toggle">
-                                    <summary>Verified GitHub contributions</summary>
-                                    <div class="project-details-content">
-                                        <p>Five merged pull requests in the public repository covering responsive landing page layouts, branding updates, high-fidelity Figma alignment, customer ordering, order tracking, and inventory workflows.</p>
-                                    </div>
-                                </details>
-                                <div class="project-actions">
+                                <span class="contrib-role">Role: Responsive UI, Figma Alignment &amp; Ordering Flows</span>
+                                <p>Neighborhood food site with menus, mobile ordering, and order tracking.</p>
+                                <div class="project-card-footer">
+                                    <button type="button" class="project-trigger" data-project-key="cornercravings">View Details &rarr;</button>
                                     <a href="https://github.com/rheywindarantan-web/Corner-Cravings" target="_blank"
-                                        rel="noopener noreferrer" class="btn btn-secondary btn-sm">View Team Repo</a>
-                                    <button type="button" class="btn btn-ghost btn-sm"
-                                        data-preview-src="assets/images/projects/corner-cravings.webp"
-                                        data-preview-title="Corner Cravings — Team Project Preview"
-                                        data-preview-alt="Corner Cravings responsive restaurant landing page"
-                                        data-preview-caption="Collaborative restaurant website where Ivan contributed responsive UI and customer ordering/tracking workflows.">Preview</button>
+                                        rel="noopener noreferrer" class="project-ext-link">Team Repo &nearr;</a>
                                 </div>
                             </div>
                         </article>
 
-                        <!-- Ohana Biz -->
-                        <article class="office-card office-card--interactive project-card"
-                            data-project-categories="contributions,business,web-apps" data-project-origin="contribution">
-                            <span class="project-pixel-corner" aria-hidden="true"></span>
+                        <article class="project-card" data-reveal>
                             <div class="project-thumb">
-                                <img src="assets/images/projects/ohana-biz.webp"
-                                    alt="Ohana Business Consultancy Inc. client service progress portal homepage"
-                                    width="1440" height="686" loading="lazy" decoding="async">
-                                <div class="project-badge-row">
-                                    <span class="status-badge status-badge--contrib">CONTRIBUTOR</span>
-                                    <span class="status-badge">SERVICE PORTAL</span>
-                                </div>
+                                <button type="button" class="project-thumb-btn" data-project-key="ohanabiz"
+                                    aria-label="Open Ohana Biz contribution details">
+                                    <img src="assets/images/projects/ohana-biz.webp"
+                                        alt="Ohana Biz client service progress portal" width="1440" height="686"
+                                        loading="lazy" decoding="async">
+                                </button>
+                                <span class="project-tag">CONTRIBUTOR</span>
                             </div>
                             <div class="project-body">
                                 <h3>Ohana Biz</h3>
-                                <p class="project-problem">Problem: Consultancy clients often have to message or visit repeatedly just to check the status of document processing requests.</p>
-                                <p class="project-summary">
-                                    A collaborative work-progress monitoring web portal enabling clients of a business
-                                    consultancy to sign in, explore services, and check the current status of their
-                                    requests online.
-                                </p>
-                                <div class="project-meta">
-                                    <span><strong>My Role:</strong> Project Contributor</span>
-                                    <span><strong>Hosting:</strong> Free-tier web host</span>
-                                </div>
-                                <details class="project-details-toggle">
-                                    <summary>Project notes</summary>
-                                    <div class="project-details-content">
-                                        <p>Built as a collaborative project for tracking service requests and client progress. Hosted on a free-tier domain (`ohanabiz.xo.je`), with an instant Preview option available below.</p>
-                                    </div>
-                                </details>
-                                <div class="project-actions">
+                                <span class="contrib-role">Role: Project Contributor</span>
+                                <p>Client progress portal for tracking business document service requests online.</p>
+                                <div class="project-card-footer">
+                                    <button type="button" class="project-trigger" data-project-key="ohanabiz">View Details &rarr;</button>
                                     <a href="https://ohanabiz.xo.je/index.php" target="_blank"
-                                        rel="noopener noreferrer" class="btn btn-secondary btn-sm">Visit Site &nearr;</a>
-                                    <button type="button" class="btn btn-ghost btn-sm"
-                                        data-preview-src="assets/images/projects/ohana-biz.webp"
-                                        data-preview-title="Ohana Biz — Client Progress Portal Preview"
-                                        data-preview-alt="Ohana Business Consultancy client portal homepage"
-                                        data-preview-caption="Collaborative work-progress monitoring web portal for business and public document services.">Preview</button>
+                                        rel="noopener noreferrer" class="project-ext-link">Site &nearr;</a>
                                 </div>
                             </div>
                         </article>
@@ -1031,130 +796,169 @@
         </section>
 
         <!-- =================================================================
-             HOW I WORK — OFFICE PLANNING WHITEBOARD
+             HOW I WORK — PROGRESSIVE CONNECTED 5-STEP TIMELINE
              ================================================================= -->
-        <section id="process" class="section section-alt">
+        <section id="process" class="section">
             <div class="container">
-                <div class="section-header">
-                    <span class="pixel-label">PLANNING WHITEBOARD</span>
-                    <h2>How I Work — From Problem to Solution</h2>
-                    <p class="section-lead">
-                        This is the personal step-by-step approach I follow when tackling projects—keeping the focus
-                        on clarity, honest testing, and steady improvement.
-                    </p>
+                <div class="section-head" data-reveal>
+                    <span class="eyebrow">WORKFLOW</span>
+                    <h2>How I Work</h2>
                 </div>
 
-                <div class="whiteboard-frame">
-                    <div class="whiteboard-tray">
-                        <span class="pixel-label pixel-label--sage" style="margin:0;">IMAGINE &middot; PLAN &middot; BUILD</span>
-                        <div class="whiteboard-markers" aria-hidden="true">
-                            <span class="marker-chip" style="background:#6578C8;"></span>
-                            <span class="marker-chip" style="background:#598268;"></span>
-                            <span class="marker-chip" style="background:#C87A52;"></span>
+                <ol class="timeline" data-reveal-stagger>
+                    <li class="timeline-step" data-reveal>
+                        <div class="timeline-track">
+                            <span class="timeline-dot" aria-hidden="true">01</span>
+                            <span class="timeline-connector" aria-hidden="true">
+                                <span class="timeline-connector-fill"></span>
+                            </span>
                         </div>
-                    </div>
-
-                    <ol class="process-steps" style="list-style: none;">
-                        <li class="process-step">
-                            <span class="process-step-num">01</span>
+                        <div class="timeline-content">
                             <h3>Understand</h3>
-                            <p>Listen carefully and learn what the user or business actually needs—before jumping into code.</p>
-                        </li>
-                        <li class="process-step">
-                            <span class="process-step-num">02</span>
+                            <p>Clarify the real user or business need first.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-step" data-reveal>
+                        <div class="timeline-track">
+                            <span class="timeline-dot" aria-hidden="true">02</span>
+                            <span class="timeline-connector" aria-hidden="true">
+                                <span class="timeline-connector-fill"></span>
+                            </span>
+                        </div>
+                        <div class="timeline-content">
                             <h3>Plan</h3>
-                            <p>Break the problem into small, manageable parts and map out the data and user workflow clearly.</p>
-                        </li>
-                        <li class="process-step">
-                            <span class="process-step-num">03</span>
+                            <p>Break the workflow into clear, manageable steps.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-step" data-reveal>
+                        <div class="timeline-track">
+                            <span class="timeline-dot" aria-hidden="true">03</span>
+                            <span class="timeline-connector" aria-hidden="true">
+                                <span class="timeline-connector-fill"></span>
+                            </span>
+                        </div>
+                        <div class="timeline-content">
                             <h3>Build</h3>
-                            <p>Develop the application step by step using suitable web technologies and AI-assisted development tools.</p>
-                        </li>
-                        <li class="process-step">
-                            <span class="process-step-num">04</span>
+                            <p>Develop clean tools using web tech and AI assistance.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-step" data-reveal>
+                        <div class="timeline-track">
+                            <span class="timeline-dot" aria-hidden="true">04</span>
+                            <span class="timeline-connector" aria-hidden="true">
+                                <span class="timeline-connector-fill"></span>
+                            </span>
+                        </div>
+                        <div class="timeline-content">
                             <h3>Test</h3>
-                            <p>Actively hunt for bugs, edge cases, and inconsistencies—verifying outputs instead of assuming they work.</p>
-                        </li>
-                        <li class="process-step">
-                            <span class="process-step-num">05</span>
+                            <p>Verify edge cases, fix bugs, and check real behavior.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-step" data-reveal>
+                        <div class="timeline-track">
+                            <span class="timeline-dot" aria-hidden="true">05</span>
+                        </div>
+                        <div class="timeline-content">
                             <h3>Improve</h3>
-                            <p>Use real testing evidence and feedback to refine clarity, performance, and reliability.</p>
-                        </li>
-                    </ol>
-                </div>
+                            <p>Refine clarity and speed based on evidence and feedback.</p>
+                        </div>
+                    </li>
+                </ol>
             </div>
         </section>
 
         <!-- =================================================================
-             ABOUT ME — OFFICE STAFF ID CARD & STORY
+             ABOUT ME — REAL PHOTOGRAPH + PIXEL CONTINUITY + COMPACT SKILLS
              ================================================================= -->
-        <section id="about" class="section">
+        <section id="about" class="section section-alt">
             <div class="container">
-                <div class="section-header">
-                    <span class="pixel-label pixel-label--sage">THE PERSON BEHIND THE PROJECTS</span>
-                    <h2>About Me</h2>
-                </div>
-
                 <div class="about-grid">
-                    <!-- Employee-style Office ID Card preserving Ivan's real portrait -->
-                    <aside class="id-card" aria-label="Developer Office ID Card">
-                        <div class="id-card-lanyard">
-                            <span>OFFICE ID &middot; 001</span>
-                            <span class="id-card-slot" aria-hidden="true"></span>
+                    <aside class="id-card about-photo-wrap" aria-label="Ivan Lee Dorillo Profile Card" data-reveal="scale">
+                        <span class="pixel-pin pixel-pin--tl" aria-hidden="true"></span>
+                        <span class="pixel-pin pixel-pin--br" aria-hidden="true"></span>
+                        <div class="id-card-top">
+                            <span>STAFF ID &middot; 01</span>
                             <span>BUILDER</span>
                         </div>
                         <div class="id-card-body">
-                            <div class="id-photo-frame">
+                            <div class="id-photo">
                                 <img src="assets/images/profile/ivan-dorillo-portrait.webp"
-                                    alt="Portrait photo of Ivan Lee Dorillo" width="1122" height="1402" loading="lazy"
-                                    decoding="async">
+                                    alt="Portrait photograph of Ivan Lee Dorillo" width="1122" height="1402"
+                                    loading="lazy" decoding="async">
                             </div>
-                            <div class="id-name">Ivan Lee Dorillo</div>
-                            <div class="id-role">Aspiring Digital Developer</div>
-                            <ul class="id-meta-list">
-                                <li><strong>Location</strong><span>Bulacan, Philippines</span></li>
-                                <li><strong>Degree</strong><span>BS Information Technology</span></li>
-                                <li><strong>College</strong><span>Baliuag Polytechnic College</span></li>
-                                <li><strong>High School</strong><span>Alexis G. Santos NHS</span></li>
-                                <li><strong>Focus</strong><span>Web Apps &amp; AI-Assisted Tools</span></li>
-                            </ul>
+                            <div>
+                                <div class="id-name">Ivan Lee Dorillo</div>
+                                <div class="id-meta">BSIT Student &middot; Bulacan, Philippines</div>
+                            </div>
                         </div>
                     </aside>
 
-                    <!-- Personal story & honest AI workflow framing -->
-                    <div class="about-story">
-                        <p>
-                            I'm Ivan, an Information Technology student based in Bulacan, Philippines, and an aspiring
-                            digital developer who enjoys turning complicated ideas into practical systems. I focus on
-                            understanding problems, planning workflows, testing results, and continuously improving
-                            what I build.
-                        </p>
-                        <p>
-                            What draws me most to software is figuring out how pieces fit together—spotting where a
-                            process gets confusing, reading documentation closely, catching bugs before users hit them,
-                            and shaping interfaces that ordinary people can actually navigate with confidence.
-                        </p>
-
-                        <div class="ai-honesty-box">
-                            <h3>How I Use AI-Assisted Development</h3>
-                            <p>
-                                I use modern AI-assisted development tools openly to support my learning, prototyping,
-                                and implementation workflow. I treat AI as a fast drafting partner—never a substitute
-                                for understanding the problem, checking business logic, debugging edge cases, writing
-                                tests, and verifying every output myself.
-                            </p>
-                        </div>
-
+                    <div class="about-copy" data-reveal>
                         <div>
-                            <h3 style="font-size: 1rem; margin-bottom: 0.65rem;">Core Strengths I Bring to a Project</h3>
-                            <div class="strengths-chips">
-                                <span class="strength-chip">Logical &amp; Critical Thinking</span>
-                                <span class="strength-chip">Workflow &amp; System Planning</span>
-                                <span class="strength-chip">Bug Hunting &amp; Debugging</span>
-                                <span class="strength-chip">Application Testing</span>
-                                <span class="strength-chip">Reading Technical Docs</span>
-                                <span class="strength-chip">AI-Assisted Building</span>
-                                <span class="strength-chip">Continuous Learning</span>
+                            <span class="eyebrow">ABOUT ME</span>
+                            <h2>The Person Behind the Projects</h2>
+                        </div>
+                        <p class="lead">
+                            I'm Ivan, an IT student who enjoys solving problems, understanding systems, and building
+                            practical digital tools. I focus on planning, debugging, testing, and continuously
+                            improving my projects.
+                        </p>
+                        <button id="about-more-toggle" type="button" class="btn btn-secondary btn-sm"
+                            aria-expanded="false" aria-controls="about-more-panel">
+                            More About Me
+                        </button>
+
+                        <div id="about-more-panel" class="about-more-panel" hidden>
+                            <p><strong>Education:</strong> Bachelor of Science in Information Technology at Baliuag Polytechnic College (graduate of Alexis G. Santos National High School).</p>
+                            <p><strong>Strengths:</strong> Logical workflow design, reading technical documentation closely, catching bugs early, automated &amp; manual QA testing, and turning messy processes into approachable interfaces.</p>
+                            <p><strong>AI Workflow:</strong> I use modern AI tools openly to prototype faster while keeping planning, verification, debugging, and final judgment firmly mine. <em>Imagine. Plan. Build.</em></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Compact Grouped Skills (No Heavy Boxes) -->
+                <div style="margin-top: 3rem; padding-top: 2.25rem; border-top: 1px solid var(--border-subtle);"
+                    data-reveal>
+                    <span class="eyebrow eyebrow--wood">TOOLS &amp; SKILLS</span>
+                    <div class="skills-groups">
+                        <div class="skill-cat">
+                            <h3>Development</h3>
+                            <div class="chip-list">
+                                <span class="skill-chip">HTML5</span>
+                                <span class="skill-chip">CSS3</span>
+                                <span class="skill-chip">PHP</span>
+                                <span class="skill-chip">Laravel</span>
+                                <span class="skill-chip">JavaScript</span>
+                                <span class="skill-chip">React</span>
+                            </div>
+                        </div>
+                        <div class="skill-cat">
+                            <h3>Databases &amp; Tools</h3>
+                            <div class="chip-list">
+                                <span class="skill-chip">MySQL / MariaDB</span>
+                                <span class="skill-chip">SQLite</span>
+                                <span class="skill-chip">Git &amp; GitHub</span>
+                                <span class="skill-chip">Vite</span>
+                                <span class="skill-chip">XAMPP</span>
+                            </div>
+                        </div>
+                        <div class="skill-cat">
+                            <h3>AI Tools</h3>
+                            <div class="chip-list">
+                                <span class="skill-chip">AI-Assisted Dev</span>
+                                <span class="skill-chip">Gemini API</span>
+                                <span class="skill-chip">OpenAI API</span>
+                                <span class="skill-chip">Prompt Guardrails</span>
+                            </div>
+                        </div>
+                        <div class="skill-cat">
+                            <h3>Testing &amp; Debugging</h3>
+                            <div class="chip-list">
+                                <span class="skill-chip">Workflow Audits</span>
+                                <span class="skill-chip">PHPUnit</span>
+                                <span class="skill-chip">Vitest</span>
+                                <span class="skill-chip">Playwright</span>
+                                <span class="skill-chip">Manual QA</span>
                             </div>
                         </div>
                     </div>
@@ -1163,233 +967,82 @@
         </section>
 
         <!-- =================================================================
-             TECHNICAL SKILLS (SECONDARY, FOR RECRUITERS & TECHNICAL CLIENTS)
-             ================================================================= -->
-        <section id="skills" class="section section-alt">
-            <div class="container">
-                <div class="section-header">
-                    <span class="pixel-label pixel-label--blue">TECHNICAL REFERENCE</span>
-                    <h2>Tools &amp; Technical Skills</h2>
-                    <p class="section-lead">
-                        For recruiters and technical collaborators: an honest breakdown of technologies I have used
-                        across my projects—distinguishing comfort level rather than using artificial percentage bars.
-                    </p>
-                </div>
-
-                <div class="skills-grid">
-                    <div class="office-card skill-group">
-                        <h3>Web Development</h3>
-                        <ul class="skill-tier-list">
-                            <li class="skill-tier-item">
-                                <span class="skill-name">HTML5 &amp; Semantic Markup</span>
-                                <span class="tier-tag tier-tag--comfortable">Comfortable Using</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">CSS3 &amp; Responsive Layouts</span>
-                                <span class="tier-tag tier-tag--comfortable">Comfortable Using</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">PHP &amp; MySQL</span>
-                                <span class="tier-tag tier-tag--familiar">Familiar With</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">JavaScript &amp; TypeScript</span>
-                                <span class="tier-tag tier-tag--learning">Currently Learning</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="office-card skill-group">
-                        <h3>Frameworks &amp; Ecosystem</h3>
-                        <ul class="skill-tier-list">
-                            <li class="skill-tier-item">
-                                <span class="skill-name">Laravel (Routing, Queues, Blade)</span>
-                                <span class="tier-tag tier-tag--familiar">Familiar With</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">Git &amp; GitHub Workflows / PRs</span>
-                                <span class="tier-tag tier-tag--comfortable">Comfortable Using</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">React, Inertia &amp; Tailwind CSS</span>
-                                <span class="tier-tag tier-tag--learning">Currently Learning</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">XAMPP, Vite &amp; SQLite / MariaDB</span>
-                                <span class="tier-tag tier-tag--familiar">Familiar With</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="office-card skill-group">
-                        <h3>AI-Assisted Development</h3>
-                        <ul class="skill-tier-list">
-                            <li class="skill-tier-item">
-                                <span class="skill-name">Structured Prompting &amp; Spec Planning</span>
-                                <span class="tier-tag tier-tag--comfortable">Comfortable Using</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">Reviewing &amp; Verifying AI Code</span>
-                                <span class="tier-tag tier-tag--comfortable">Comfortable Using</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">Gemini &amp; OpenAI API Integration</span>
-                                <span class="tier-tag tier-tag--familiar">Familiar With</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">Guardrails &amp; Evidence Validation</span>
-                                <span class="tier-tag tier-tag--familiar">Familiar With</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="office-card skill-group">
-                        <h3>Quality &amp; Problem-Solving</h3>
-                        <ul class="skill-tier-list">
-                            <li class="skill-tier-item">
-                                <span class="skill-name">Workflow Analysis &amp; Debugging</span>
-                                <span class="tier-tag tier-tag--comfortable">Comfortable Using</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">Manual QA &amp; Edge-Case Testing</span>
-                                <span class="tier-tag tier-tag--comfortable">Comfortable Using</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">PHPUnit, Vitest &amp; Playwright</span>
-                                <span class="tier-tag tier-tag--familiar">Familiar With</span>
-                            </li>
-                            <li class="skill-tier-item">
-                                <span class="skill-name">Technical Documentation &amp; Audits</span>
-                                <span class="tier-tag tier-tag--comfortable">Comfortable Using</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- =================================================================
-             CONTACT — RECEPTION DESK
+             CONTACT — SIMPLE & FRIENDLY
              ================================================================= -->
         <section id="contact" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="pixel-label pixel-label--amber">RECEPTION DESK</span>
-                    <h2>Let's Build Something Useful.</h2>
-                    <p class="section-lead">
-                        Have an idea, a project, an internship opportunity, or a messy workflow you want to talk
-                        through? Leave a note at the desk—I'd be happy to hear from you.
+            <div class="container contact-grid" data-reveal>
+                <div class="contact-aside">
+                    <div>
+                        <span class="eyebrow">CONTACT</span>
+                        <h2>Let's Build Something Useful.</h2>
+                        <p class="lead">Have an idea or a problem to solve? Let's talk.</p>
+                    </div>
+
+                    <p style="font-size: 0.95rem;">
+                        <strong>Email:</strong>
+                        <a href="mailto:ivanleedorillo@gmail.com">ivanleedorillo@gmail.com</a>
                     </p>
+
+                    <div class="social-row" aria-label="Verified social links">
+                        <a class="social-pill" href="https://github.com/ivanleedorillo-ops" target="_blank"
+                            rel="noopener noreferrer">GitHub &nearr;</a>
+                        <a class="social-pill" href="https://www.linkedin.com/in/ivan-lee-dorillo-0585aa426"
+                            target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+                        <a class="social-pill" href="https://web.facebook.com/ivanlee.dorillo" target="_blank"
+                            rel="noopener noreferrer">Facebook &nearr;</a>
+                    </div>
                 </div>
 
-                <div class="contact-grid">
-                    <div class="office-card reception-card">
-                        <div>
-                            <h3 style="margin-bottom: 0.4rem;">Direct Office Channels</h3>
-                            <p style="font-size: 0.93rem;">
-                                Prefer email or checking out my code directly? Reach me through any verified channel
-                                below.
-                            </p>
+                <div class="contact-form-panel">
+                    <form id="contact-form" action="https://formsubmit.co/ivanleedorillo@gmail.com" method="POST"
+                        novalidate>
+                        <div class="honeypot-field" aria-hidden="true">
+                            <label for="contact-honey">Leave blank</label>
+                            <input type="text" id="contact-honey" name="_honey" tabindex="-1" autocomplete="off">
                         </div>
 
-                        <ul class="contact-methods">
-                            <li>
-                                <span class="contact-method-label">EMAIL</span>
-                                <a class="contact-method-val"
-                                    href="mailto:ivanleedorillo@gmail.com">ivanleedorillo@gmail.com</a>
-                            </li>
-                            <li>
-                                <span class="contact-method-label">LOCATION</span>
-                                <span class="contact-method-val">Bustos, Bulacan, Philippines</span>
-                            </li>
-                            <li>
-                                <span class="contact-method-label">OPEN TO</span>
-                                <span class="contact-method-val">Practical Web Projects, Internships &amp; Collaborations</span>
-                            </li>
-                        </ul>
-
-                        <div class="social-row" aria-label="Verified social profiles">
-                            <a class="social-pill" href="https://github.com/ivanleedorillo-ops" target="_blank"
-                                rel="noopener noreferrer">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                    <path
-                                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                                </svg>
-                                GitHub
-                            </a>
-                            <a class="social-pill" href="https://www.linkedin.com/in/ivan-lee-dorillo-0585aa426"
-                                target="_blank" rel="noopener noreferrer">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                    <path
-                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                                </svg>
-                                LinkedIn
-                            </a>
-                            <a class="social-pill" href="https://web.facebook.com/ivanlee.dorillo" target="_blank"
-                                rel="noopener noreferrer">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                    <path
-                                        d="M22.675 0h-21.35C.597 0 0 .597 0 1.325v21.351C0 23.403.597 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.597 1.323-1.324V1.325C24 .597 23.403 0 22.675 0z" />
-                                </svg>
-                                Facebook
-                            </a>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="contact-name">Name</label>
+                                <input type="text" id="contact-name" name="name" autocomplete="name"
+                                    placeholder="Your name" required aria-describedby="error-name">
+                                <span id="error-name" class="field-error" role="alert"></span>
+                            </div>
+                            <div class="form-field">
+                                <label for="contact-email">Email</label>
+                                <input type="email" id="contact-email" name="email" autocomplete="email"
+                                    placeholder="you@example.com" required aria-describedby="error-email">
+                                <span id="error-email" class="field-error" role="alert"></span>
+                            </div>
                         </div>
-                    </div>
 
-                    <div class="office-card contact-form-card">
-                        <h3 style="margin-bottom: 1rem;">Drop a Note at the Desk</h3>
-                        <form id="contact-form" action="https://formsubmit.co/ivanleedorillo@gmail.com" method="POST"
-                            novalidate>
-                            <!-- Spam honeypot (hidden from human visitors) -->
-                            <div class="honeypot-field" aria-hidden="true">
-                                <label for="contact-honey">Leave this blank</label>
-                                <input type="text" id="contact-honey" name="_honey" tabindex="-1" autocomplete="off">
-                            </div>
+                        <div class="form-field">
+                            <label for="contact-type">Inquiry Type</label>
+                            <select id="contact-type" name="inquiry_type" required aria-describedby="error-type">
+                                <option value="">Select a topic...</option>
+                                <option value="Website or Web App">Website or Web App</option>
+                                <option value="Dashboard or Workflow Tool">Dashboard or Workflow Tool</option>
+                                <option value="BIZMIND Feedback">BIZMIND Question or Feedback</option>
+                                <option value="Internship or Collaboration">Internship or Collaboration</option>
+                                <option value="General Inquiry">General Hello</option>
+                            </select>
+                            <span id="error-type" class="field-error" role="alert"></span>
+                        </div>
 
-                            <div class="form-grid">
-                                <div class="form-field">
-                                    <label for="contact-name">Your Name</label>
-                                    <input type="text" id="contact-name" name="name" autocomplete="name"
-                                        placeholder="e.g., Maria Santos" required aria-describedby="error-name">
-                                    <span id="error-name" class="field-error" role="alert"></span>
-                                </div>
+                        <div class="form-field">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" rows="4"
+                                placeholder="Tell me briefly about your idea or question..." required
+                                aria-describedby="error-message"></textarea>
+                            <span id="error-message" class="field-error" role="alert"></span>
+                        </div>
 
-                                <div class="form-field">
-                                    <label for="contact-email">Email Address</label>
-                                    <input type="email" id="contact-email" name="email" autocomplete="email"
-                                        placeholder="you@example.com" required aria-describedby="error-email">
-                                    <span id="error-email" class="field-error" role="alert"></span>
-                                </div>
-                            </div>
+                        <button id="contact-submit" type="submit" class="btn btn-primary" style="width: 100%;">
+                            Send Message
+                        </button>
 
-                            <div class="form-field">
-                                <label for="contact-type">Project or Inquiry Type</label>
-                                <select id="contact-type" name="inquiry_type" required aria-describedby="error-type">
-                                    <option value="">Choose an option...</option>
-                                    <option value="Website or Web Application">Website or Web Application</option>
-                                    <option value="Business Dashboard or Workflow Tool">Business Dashboard or Workflow Tool</option>
-                                    <option value="BIZMIND Question or Feedback">BIZMIND Question or Feedback</option>
-                                    <option value="Internship or Collaboration">Internship or Collaboration</option>
-                                    <option value="General Inquiry">General Hello / Question</option>
-                                </select>
-                                <span id="error-type" class="field-error" role="alert"></span>
-                            </div>
-
-                            <div class="form-field">
-                                <label for="contact-message">How can I help?</label>
-                                <textarea id="contact-message" name="message" rows="4"
-                                    placeholder="Share what problem you are trying to solve, your timeline, or just say hello..."
-                                    required aria-describedby="error-message"></textarea>
-                                <span id="error-message" class="field-error" role="alert"></span>
-                            </div>
-
-                            <button id="contact-submit" type="submit" class="btn btn-primary" style="width: 100%;">
-                                Send Note to Ivan's Desk
-                            </button>
-
-                            <div id="contact-status" class="form-status" role="status" aria-live="polite" hidden></div>
-                        </form>
-                    </div>
+                        <div id="contact-status" class="form-status" role="status" aria-live="polite" hidden></div>
+                    </form>
                 </div>
             </div>
         </section>
@@ -1397,31 +1050,58 @@
 
     <footer class="site-footer">
         <div class="container footer-inner">
-            <div>
-                <p style="font-weight: 700; color: var(--text-primary);">Ivan Lee Dorillo — Building Practical Digital Solutions.</p>
-                <p style="font-size: 0.86rem; color: var(--text-muted);">&copy; 2026 Ivan Lee Dorillo &middot; Imagine. Plan. Build.</p>
-            </div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">
+                &copy; 2026 <strong style="color: var(--text-primary);">Ivan Lee Dorillo</strong> &middot; Imagine. Plan. Build.
+            </p>
             <ul class="footer-links">
                 <li><a href="#home">Home</a></li>
-                <li><a href="bizmind.html">BIZMIND Case Study</a></li>
+                <li><a href="bizmind.html">BIZMIND</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </footer>
 
-    <!-- Accessible Screenshot Preview Modal -->
-    <div id="preview-modal" class="modal-backdrop" role="dialog" aria-modal="true"
-        aria-labelledby="preview-modal-title" hidden>
+    <!-- Rich Project Details Modal (Progressive Disclosure) -->
+    <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true"
+        aria-labelledby="project-modal-title" hidden>
         <div class="modal-dialog">
             <div class="modal-header">
-                <h3 id="preview-modal-title" style="margin:0;">Project Preview</h3>
+                <div>
+                    <span id="project-modal-badge" class="eyebrow" style="margin-bottom: 0.2rem;"></span>
+                    <h3 id="project-modal-title" style="margin: 0;">Project Details</h3>
+                </div>
+                <button id="project-modal-close" class="modal-close" type="button"
+                    aria-label="Close project details">&times;</button>
+            </div>
+
+            <img id="project-modal-img" class="modal-image" src="" alt="">
+            <p id="project-modal-purpose" style="font-size: 0.96rem; color: var(--text-primary);"></p>
+
+            <div class="modal-meta-row">
+                <div><strong>My Role:</strong> <span id="project-modal-role"></span></div>
+                <div><strong>Status:</strong> <span id="project-modal-status"></span></div>
+            </div>
+
+            <h4 style="font-size: 0.9rem; margin-top: 0.5rem;">Key Highlights</h4>
+            <ul id="project-modal-features" class="modal-list"></ul>
+
+            <div id="project-modal-stack" class="chip-list" style="margin-bottom: 1.15rem;"></div>
+            <div id="project-modal-links" class="btn-group"></div>
+        </div>
+    </div>
+
+    <!-- Accessible Screenshot Lightbox Modal (for BIZMIND Expand Image) -->
+    <div id="preview-modal" class="modal-backdrop" role="dialog" aria-modal="true"
+        aria-labelledby="preview-modal-title" hidden>
+        <div class="modal-dialog" style="max-width: 960px;">
+            <div class="modal-header">
+                <h3 id="preview-modal-title" style="margin: 0;">Screenshot Preview</h3>
                 <button id="preview-modal-close" class="modal-close" type="button"
-                    aria-label="Close preview">&times;</button>
+                    aria-label="Close screenshot preview">&times;</button>
             </div>
             <img id="preview-modal-img" class="modal-image" src="" alt="">
-            <p id="preview-modal-caption" style="font-size: 0.9rem;"></p>
+            <p id="preview-modal-caption" style="font-size: 0.92rem;"></p>
         </div>
     </div>
 
