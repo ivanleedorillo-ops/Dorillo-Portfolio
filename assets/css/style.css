@@ -715,7 +715,7 @@ nav a[aria-current] {
   background: white;
   width: 100%;
   aspect-ratio: 1/1.05;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center bottom;
   border-radius: 45% 45% 1.25rem 1.25rem;
 }
