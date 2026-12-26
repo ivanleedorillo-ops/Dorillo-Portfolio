@@ -103,7 +103,7 @@ function card([id, item]) {
       ? link('bizmind.html', 'View case study', 'link', 'arrow')
       : `<details class="project-info">
  <summary>View project ${icon('arrow')}</summary>
- <div><p>${item.detail}</p><p>${item.evidence}</p><p class="stack">${item.stack}</p>
+ <div><p>${item.detail}</p><p>${item.evidence}</p><p class="stack">Project technologies · ${item.stack}</p>
  <div class="actions">${item.links.map(({ href, label }) => link(href, label)).join('')}</div></div></details>`;
   return `<article class="project-card" ${item.team ? '' : `data-project-categories="${item.categories}"`} id="project-${id}" data-reveal>
  ${photo}<div class="card-content">${info}${detail}</div></article>`;
@@ -213,13 +213,16 @@ export default layout({
  <img src="assets/images/profile/ivan-dorillo-portrait.webp" alt="Ivan Lee Dorillo" loading="lazy" data-reveal>
  <div data-reveal><p class="eyebrow">About me</p><h2>Hi, I’m <em>Ivan.</em></h2>
  <p>I’m an independent digital developer from Bulacan, Philippines, studying Information Technology at Baliuag Polytechnic College.</p>
- <p>I like figuring out how systems work and where people get stuck. I sketch the steps, prototype with AI assistance, test the result and document what I learn.</p>
+ <p>I combine my knowledge of HTML, CSS, PHP, and Laravel with logical thinking, workflow planning, testing, and AI-assisted development to build practical web applications.</p>
  <details><summary>Technical experience</summary>
- <dl><dt>Web development</dt><dd>My projects use HTML, CSS, JavaScript, PHP, Laravel, TypeScript and React. I’m continuing to practice core PHP through small exercises.</dd>
- <dt>Databases and tools</dt><dd>I’ve used MySQL, MariaDB and SQLite in projects. Git, Vite and XAMPP support my development workflow.</dd>
- <dt>AI-assisted development</dt><dd>I use AI to prototype features and explore implementation options. My projects include Gemini integration and mock providers for testing.</dd>
- <dt>System design and workflows</dt><dd>I’m comfortable breaking requirements into steps, tracing data through a system and documenting decisions.</dd>
- <dt>Software testing and debugging</dt><dd>I’m comfortable reproducing issues and checking results manually. My projects also use PHPUnit, Vitest and Playwright.</dd></dl></details>
+ <dl class="skills">
+ <div><dt>Web development</dt><dd><ul><li>HTML</li><li>CSS</li><li>PHP</li></ul></dd></div>
+ <div><dt>Framework</dt><dd><ul><li>Laravel</li></ul></dd></div>
+ <div><dt>Problem-solving &amp; software development</dt><dd><ul>
+ <li>Logical and critical thinking</li><li>Workflow planning</li><li>System analysis</li>
+ <li>Debugging</li><li>Software testing</li><li>Documentation</li>
+ <li>AI-assisted development</li><li>Continuous improvement</li></ul></dd></div>
+ </dl></details>
  </div></div></section>
  <section id="contact" class="wrap section two">
  <div data-reveal><p class="eyebrow">Get in touch</p><h2>Let’s build <em>something together.</em></h2>

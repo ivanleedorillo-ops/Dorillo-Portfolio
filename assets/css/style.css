@@ -754,6 +754,37 @@ dt {
   font-weight: 650;
   margin-top: 0.7rem;
 }
+.skills,
+.skills ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+.skills {
+  gap: 0.5rem clamp(0.75rem, 4vw, 3rem);
+}
+.skills dt {
+  text-wrap: balance;
+}
+.skills ul {
+  list-style: none;
+  margin: 0.45rem 0 0;
+  padding: 0;
+  gap: 0.45rem;
+}
+.skills li {
+  padding: 0.28rem 0.7rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.65rem;
+  background: var(--card);
+  font-size: 0.91rem;
+  font-weight: 500;
+}
+.skills > div:not(:last-child) li {
+  background: var(--mint);
+  color: var(--green);
+  border-color: transparent;
+  font-weight: 650;
+}
 /* Contact */
 .social {
   display: flex;

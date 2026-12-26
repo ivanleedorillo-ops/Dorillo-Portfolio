@@ -329,6 +329,36 @@ test('the personal introduction and sharing metadata keep analytics inside proje
   }
 });
 
+test('About separates confirmed skills from project technologies', () => {
+  const home = readFile('index.html');
+  const about = home.split('<section id="about"')[1].split('</section>')[0];
+  const groups = [...about.matchAll(/<dt>(.*?)<\/dt><dd>([\s\S]*?)<\/dd>/g)];
+  const tags = groups.map(([, , list]) => [...list.matchAll(/<li>(.*?)<\/li>/g)].map((m) => m[1]));
+  assert.deepEqual(tags, [
+    ['HTML', 'CSS', 'PHP'],
+    ['Laravel'],
+    [
+      'Logical and critical thinking',
+      'Workflow planning',
+      'System analysis',
+      'Debugging',
+      'Software testing',
+      'Documentation',
+      'AI-assisted development',
+      'Continuous improvement',
+    ],
+  ]);
+  const projectOnly = /\b(React|TypeScript|Vite|JavaScript|MySQL|MariaDB|SQLite|Playwright|PHPUnit|Vitest)\b/i;
+  assert.doesNotMatch(about, projectOnly);
+  for (const page of HTML_PAGES) {
+    assert.doesNotMatch(readFile(page).match(/<meta [^>]+>/g).join(' '), projectOnly);
+  }
+  for (const { stack } of Object.values(PROJECT_CATALOG)) {
+    if (stack) assert.ok(home.includes(`Project technologies · ${stack}`));
+  }
+  assert.match(readFile('bizmind.html'), /React and TypeScript/);
+});
+
 test('each capability has a path to a project or worked example', () => {
   const home = readFile('index.html');
   const rows = [...home.matchAll(/<article class="service"[^>]*>[\s\S]*?<a href="([^"]+)"/g)];
